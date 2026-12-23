@@ -1,0 +1,798 @@
+{
+  "schema": 1,
+  "description": "Hand-curated routing vocabulary. term_synonyms: same-technology spellings and Roman Urdu content words. mak_modules: one trigger phrase, one strong keyword or two keywords load a module; negative terms cancel all but a trigger phrase; menu is the line shown when nothing matches. known_gaps: platforms with no skill. Never copy evaluation queries into this file and never tune against tests/routing_holdout.json.",
+  "term_synonyms": {
+    "net": ["dotnet"],
+    "c#": ["csharp"],
+    "nextjs": ["next.js"],
+    "next.js": ["nextjs"],
+    "threejs": ["three.js"],
+    "react.js": ["react"],
+    "reactjs": ["react"],
+    "tailwindcss": ["tailwind"],
+    "postgresql": ["postgres"],
+    "k8s": ["kubernetes"],
+    "ts": ["typescript"],
+    "a11y": ["accessibility", "wcag"],
+    "auth": ["authentication", "authorization", "oauth", "jwt"],
+    "authn": ["authentication"],
+    "authz": ["authorization", "bola", "idor"],
+    "perf": ["performance", "slow", "latency"],
+    "db": ["database", "sql"],
+    "banani": ["create"],
+    "banao": ["create", "build"],
+    "banado": ["create", "build"],
+    "theek": ["fix", "debug"],
+    "masla": ["bug", "problem"],
+    "kharab": ["broken", "bug"],
+    "sust": ["slow", "performance"],
+    "dhimi": ["slow", "performance"],
+    "jaanch": ["audit", "review"],
+    "tehqiq": ["research"],
+    "safha": ["page"],
+    "tajziya": ["analysis", "audit"],
+    "tijarat": ["export", "trade"],
+    "karobar": ["business", "marketing"],
+    "bhejo": ["send"],
+    "likho": ["write"],
+    "tasveer": ["image", "images"],
+    "tasveerein": ["images", "gallery"],
+    "ranking": ["seo", "rank"],
+    "kharidaar": ["buyer", "buyers", "outreach"],
+    "tasweer": ["image", "photo"],
+    "tasver": ["image", "photo"],
+    "tasaweer": ["image", "photo"],
+    "tasveeron": ["image", "photo"],
+    "tasweeren": ["image", "photo"],
+    "tasveeren": ["image", "photo"],
+    "tasaveer": ["image", "photo"],
+    "awaz": ["voice", "audio"],
+    "awaaz": ["voice", "audio"],
+    "raftaar": ["speed", "performance"],
+    "raftar": ["speed", "performance"],
+    "atak": ["slow", "freeze"],
+    "atakti": ["slow", "freeze"],
+    "atakta": ["slow", "freeze"],
+    "latak": ["slow", "freeze"],
+    "latakti": ["slow", "freeze"],
+    "latakta": ["slow", "freeze"],
+    "khulti": ["open", "load"],
+    "khulta": ["open", "load"],
+    "khulte": ["open", "load"],
+    "khulne": ["open", "load"],
+    "khulna": ["open", "load"],
+    "hifazat": ["security", "secure"],
+    "mehfooz": ["security", "secure"],
+    "mehfuz": ["security", "secure"],
+    "chori": ["stolen", "theft"],
+    "khatra": ["risk", "security"],
+    "khatrah": ["risk", "security"],
+    "ijazat": ["permission", "access"],
+    "muft": ["free"],
+    "sasta": ["cheap", "budget"],
+    "sasti": ["cheap", "budget"],
+    "saste": ["cheap", "budget"],
+    "mehnga": ["expensive", "cost"],
+    "mehngi": ["expensive", "cost"],
+    "mehnge": ["expensive", "cost"],
+    "mehenga": ["expensive", "cost"],
+    "mehengi": ["expensive", "cost"],
+    "mahanga": ["expensive", "cost"],
+    "mahangi": ["expensive", "cost"],
+    "paisa": ["money", "cost"],
+    "paise": ["money", "cost"],
+    "paisay": ["money", "cost"],
+    "paisey": ["money", "cost"],
+    "kharcha": ["cost", "budget"],
+    "kharch": ["cost", "budget"],
+    "kharche": ["cost", "budget"],
+    "kharchay": ["cost", "budget"],
+    "bachat": ["saving", "budget"],
+    "qeemat": ["price"],
+    "qimat": ["price"],
+    "ishtihar": ["ads", "advertising"],
+    "ishtihaar": ["ads", "advertising"],
+    "ishtiharat": ["ads", "advertising"],
+    "gahak": ["customer"],
+    "gahaak": ["customer"],
+    "grahak": ["customer"],
+    "gaahak": ["customer"],
+    "khareedar": ["buyer", "outreach"],
+    "kharidar": ["buyer", "outreach"],
+    "kharidaron": ["buyer", "outreach"],
+    "khareedaron": ["buyer", "outreach"],
+    "dukan": ["store", "shop"],
+    "dukaan": ["store", "shop"],
+    "tohfa": ["gift", "gifting"],
+    "tohfay": ["gift", "gifting"],
+    "tohfe": ["gift", "gifting"],
+    "safai": ["clean", "cleanup"],
+    "saaf": ["clean", "cleanup"],
+    "saf": ["clean", "cleanup"],
+    "jagah": ["space"],
+    "bhara": ["full"],
+    "bhargaya": ["full"],
+    "bhargayi": ["full"],
+    "bhari": ["heavy", "full"],
+    "bhaari": ["heavy", "full"],
+    "faltu": ["unused", "junk"],
+    "fazool": ["unused", "junk"],
+    "purana": ["old"],
+    "purani": ["old"],
+    "purane": ["old"],
+    "kitab": ["book"],
+    "kitaab": ["book"],
+    "seerat": ["seerah"],
+    "sirat": ["seerah"],
+    "sirah": ["seerah"],
+    "hadees": ["hadith"],
+    "hadis": ["hadith"],
+    "ahadees": ["hadith"],
+    "ahadith": ["hadith"],
+    "ilhad": ["atheism"],
+    "mulhid": ["atheism"],
+    "mulhideen": ["atheism"],
+    "dehriya": ["atheism"],
+    "dehriyat": ["atheism"],
+    "aitraz": ["objection", "doubt"],
+    "aitraaz": ["objection", "doubt"],
+    "etraz": ["objection", "doubt"],
+    "aitrazat": ["objection", "doubt"],
+    "shubha": ["objection", "doubt"],
+    "shubhat": ["objection", "doubt"],
+    "shubahat": ["objection", "doubt"],
+    "jawab": ["answer"],
+    "jawabat": ["answer"],
+    "sawal": ["question"],
+    "sawalat": ["question"],
+    "hawala": ["citation", "reference"],
+    "hawalay": ["citation", "reference"],
+    "hawale": ["citation", "reference"],
+    "hawalajat": ["citation", "reference"],
+    "dars": ["lecture", "lesson"],
+    "talib": ["student"],
+    "tulaba": ["student"],
+    "talaba": ["student"],
+    "fehrist": ["list", "checklist"],
+    "mukammal": ["complete"],
+    "poora": ["complete"],
+    "poori": ["complete"],
+    "poore": ["complete"],
+    "pura": ["complete"],
+    "puri": ["complete"],
+    "baqi": ["remaining", "pending"],
+    "baaqi": ["remaining", "pending"],
+    "baki": ["remaining", "pending"],
+    "adhoora": ["incomplete", "pending"],
+    "adhuri": ["incomplete", "pending"],
+    "adhoori": ["incomplete", "pending"],
+    "khoobsurat": ["beautiful", "design"],
+    "khubsurat": ["beautiful", "design"],
+    "saada": ["simple", "minimalist"],
+    "sada": ["simple", "minimalist"],
+    "saadi": ["simple", "minimalist"],
+    "sadgi": ["simple", "minimalist"],
+    "chubhta": ["harsh", "cluttered"],
+    "chubhti": ["harsh", "cluttered"],
+    "harkat": ["animation", "motion"],
+    "rang": ["color"],
+    "dhoondo": ["find", "search"],
+    "dhundo": ["find", "search"],
+    "dhoondna": ["find", "search"],
+    "dhundna": ["find", "search"],
+    "talash": ["find", "search"],
+    "bechna": ["sell", "sales"],
+    "bechni": ["sell", "sales"],
+    "becho": ["sell", "sales"],
+    "bikri": ["sell", "sales"],
+    "farokht": ["sell", "sales"],
+    "rabta": ["contact"],
+    "galat": ["wrong"],
+    "ghalat": ["wrong"],
+    "toota": ["broken"],
+    "tooti": ["broken"],
+    "tuta": ["broken"],
+    "tuti": ["broken"],
+    "jama": ["submit"],
+    "bhejna": ["send"],
+    "bhejta": ["send"],
+    "bhejti": ["send"],
+    "bhejni": ["send"],
+    "likhna": ["write"],
+    "likhni": ["write"],
+    "tehreer": ["write"],
+    "mazmoon": ["article"],
+    "dikhti": ["appear", "visible"],
+    "dikhta": ["appear", "visible"],
+    "dikhte": ["appear", "visible"],
+    "dikhna": ["appear", "visible"],
+    "dikhai": ["appear", "visible"],
+    "nazar": ["appear", "visible"],
+    "naqal": ["copy", "clone"],
+    "intezar": ["wait", "slow"],
+    "intezaar": ["wait", "slow"],
+    "ghaib": ["missing"],
+    "gayab": ["missing"],
+    "dhundla": ["blurry"],
+    "dhundli": ["blurry"],
+    "dhundle": ["blurry"],
+    "dhundhla": ["blurry"],
+    "dhundhli": ["blurry"],
+    "tedha": ["crooked"],
+    "tedhi": ["crooked"],
+    "tedhe": ["crooked"],
+    "terha": ["crooked"],
+    "terhi": ["crooked"],
+    "kata": ["cut", "cropped"],
+    "kati": ["cut", "cropped"],
+    "kate": ["cut", "cropped"],
+    "kaat": ["cut", "cropped"],
+    "kat": ["cut", "cropped"],
+    "katti": ["cut", "cropped"],
+    "kattee": ["cut", "cropped"],
+    "foran": ["fast", "quick"],
+    "fauran": ["fast", "quick"],
+    "foren": ["fast", "quick"],
+    "jaldi": ["fast", "quick"],
+    "thok": ["wholesale"],
+    "behtar": ["improve"],
+    "behter": ["improve"],
+    "ghalti": ["mistake", "error"],
+    "ghaltiyan": ["mistake", "error"],
+    "ghaltiyaan": ["mistake", "error"],
+    "khata": ["account"],
+    "khaata": ["account"],
+    "khaate": ["account"],
+    "naya": ["new"],
+    "naye": ["new"],
+    "nayi": ["new"],
+    "nai": ["new"],
+    "naey": ["new"],
+    "tasdeeq": ["verify"],
+    "saboot": ["proof", "evidence"],
+    "mareez": ["patient"],
+    "malik": ["owner"],
+    "oauth2": ["oauth"],
+    "insta": ["instagram"],
+    "fb": ["facebook"],
+    "yt": ["youtube"],
+    "pics": ["photo"],
+    "pic": ["photo"],
+    "photos": ["photo", "image"],
+    "pictures": ["photo", "image"],
+    "picture": ["photo", "image"],
+    "reactnative": ["react-native"]
+  },
+  "known_gaps": [
+    {"id": "3d-build", "label": "3D build work (Three.js, WebGL, Blender)", "phrases": ["three.js", "threejs", "webgl", "blender", "react three fiber", "3d"], "note": "Module design-motion-visual-qa covers only when to use 3D and the guard for weak phones."},
+    {"id": "react-native-expo", "label": "React Native / Expo", "phrases": ["react native", "reactnative", "react-native", "expo", "eas build"], "not_phrases": ["trade expo", "expo center", "expo centre", "expo stall", "expo booth", "leather expo", "dubai expo", "expo 2020", "expo exhibition", "lahore expo", "karachi expo", "expo lahore", "expo karachi", "at the expo", "visit expo", "visit the expo", "book a stall"]},
+    {"id": "flutter-native-mobile", "label": "Flutter / native iOS or Android", "phrases": ["flutter", "swiftui", "kotlin", "jetpack compose", "xcode", "android studio"]},
+    {"id": "app-store-listing", "label": "App Store / Play Store listing", "phrases": ["app store", "play store", "google play console", "testflight"]},
+    {"id": "shopify", "label": "Shopify / Liquid", "phrases": ["shopify"]},
+    {"id": "woocommerce", "label": "WooCommerce", "phrases": ["woocommerce", "woo commerce"]},
+    {"id": "other-cms", "label": "Drupal / Joomla / Magento / Webflow / Wix / Squarespace", "phrases": ["drupal", "joomla", "magento", "webflow", "wix", "squarespace"]}
+  ],
+  "mak_modules": {
+    "security-shield": {
+      "path": "skills/mak/references/security-shield.md",
+      "status": "active",
+      "menu": "security audit and fix: hackers, leaked keys or passwords, login/OAuth, admin pages, who can see whose data, unsafe packages",
+      "trigger_phrases": ["audit and fix security", "pasted an api key", "pasted api key", "leaked api key", "secret leak", "exposed key", "security shield", "appsec", "open table", "rls policy", "exposed admin", "access control", "without login", "without logging in", "other user's data", "another user's data", "other people's data", "rate limit", "brute force", "sql injection", "security check", "security audit", "security scan", "penetration test", "pen test", "vulnerable package", "npm audit", "dependency audit", "env file", "address bar", "change the id", "changed the id", "change the url", "changed the url", "someone else's data", "someone else's order", "someone else's record", "another customer's", "another patient's", "other patients", "other customers' data", "other customers data", "other company's data", "hardcoded password", "password in code", "admin panel", "admin page", "open database", "public bucket", "account takeover"],
+      "strong_keywords": ["security", "secure", "vulnerability", "vulnerable", "hacker", "hacked", "hack", "exploit", "xss", "csrf", "ssrf", "idor", "malware", "phishing", "pentest", "owasp", "breach"],
+      "keywords": ["secret", "leak", "api key", "token", "rls", "cors", "csp", "supply chain", "postinstall", "swagger", "umbraco login", "leaked", "oauth", "login", "password", "admin", "exposed", "access", "permission", "key", "authentication", "authorization", "session", "jwt", "package", "dependency", "header", "unauthorized", "private", "stolen", "attack", "encryption", "credentials", "public"],
+      "delegated_skills": ["security-assessment", "security-gate", "api-security-audit", "devsecops", "security-reviewer"],
+      "intent_tags": ["secret_security_incident", "audit_research", "fix_verify"],
+      "negative_terms": ["recipe", "poem", "logo design", "leather export", "cancellationtoken", "design token", "primary key", "foreign key", "keyboard", "npm package version", "security guard", "security deposit", "social security", "food security"]
+    },
+    "seo-geo-aeo-playbook": {
+      "path": "skills/mak/references/seo-geo-aeo-playbook.md",
+      "status": "active",
+      "menu": "being found: Google ranking and indexing, keywords, backlinks, local/Maps, schema, sitemap, answers of ChatGPT and other AI",
+      "trigger_phrases": ["not ranking", "isn't ranking", "isnt ranking", "why isn't", "keyword audit", "keyword research", "topical map", "domain rating", "featured snippet", "ai citation", "google business profile", "roman urdu keyword", "search console", "google par", "google pe", "google mein", "google me", "google search", "search engine", "search result", "first page of google", "rich result", "rich snippet", "structured data", "meta title", "meta description", "title tag", "link building", "guest post", "search volume", "people also ask", "answer engine", "ai overview", "organic traffic", "not indexed", "google maps", "near me", "local pack", "domain authority", "internal link"],
+      "strong_keywords": ["seo", "aeo", "geo", "serp", "backlink", "indexing", "indexed", "deindexed", "hreflang", "sitemap", "canonical", "breadcrumb", "rankings"],
+      "keywords": ["rank", "schema", "faq", "howto", "paa", "gbp", "local seo", "pagespeed", "gsc", "eeat", "pakistan", "gcc", "keyword", "google", "search", "chatgpt", "perplexity", "gemini", "competitor", "competition", "traffic", "organic", "visibility", "found", "appear", "visible", "index", "crawl", "robots.txt", "snippet", "citation", "cited", "mention", "title", "meta", "topical", "content gap", "phrase", "query"],
+      "delegated_skills": ["seo", "seo-audit", "schema", "programmatic-seo", "conversion-tracking"],
+      "intent_tags": ["audit_research", "fix_verify", "build"],
+      "negative_terms": ["sql", "docker", "ef core", "recipe", "elasticsearch", "search box", "search bar", "search api", "binary search", "vector search", "geolocation", "database index", "sql index", "google login", "google oauth", "google sign in", "full text search", "search component"]
+    },
+    "design-motion-visual-qa": {
+      "path": "skills/mak/references/design-motion-visual-qa.md",
+      "status": "active",
+      "menu": "how it looks and moves: cleaner or premium UI, remove the AI-made look, layout, spacing, fonts, colours, animation, 3D",
+      "trigger_phrases": ["minimalist with scroll animation", "scroll animation", "clone the layout", "clone layout", "layout and motion", "reference site", "anti-ai look", "anti ai look", "visual qa", "gift box assembly", "zipper progress", "tilt zoom", "ai generated look", "ai-made look", "looks ai", "looks generic", "looks cheap", "template look", "too cluttered", "too busy", "clean look", "premium look", "modern look", "look and feel", "hover effect", "page transition", "micro interaction", "hero section", "white space", "dark mode", "color scheme", "colour scheme", "color palette", "ui polish", "ui kit", "react bits", "motion sites", "3d model", "3d website", "3d scene"],
+      "strong_keywords": ["minimal", "minimalist", "minimalistic", "clutter", "cluttered", "animation", "animate", "animated", "gsap", "parallax", "unslop", "slop", "motion", "three.js", "threejs", "webgl", "redesign", "typography", "aesthetic", "ux", "gaudy", "harsh"],
+      "keywords": ["luxury", "scrolltrigger", "motion.dev", "anime.js", "react bits", "motionsites", "visual", "spacing", "tokens", "favicon", "clone", "rebuild", "design", "logo", "icon", "look", "looks", "ui", "layout", "whitespace", "font", "color", "colour", "theme", "hero", "hover", "scroll", "3d", "premium", "beautiful", "elegant", "modern", "simple", "clean", "style", "interface", "crowded", "professional", "generic", "eyes", "banner", "section", "background", "card"],
+      "delegated_skills": ["frontend-design", "theme-factory", "web-qa", "webapp-testing", "accessibility", "a11y-architect"],
+      "intent_tags": ["build", "audit_research", "fix_verify"],
+      "negative_terms": ["sql", "database", "customs", "recipe", "api design", "system design", "database design", "schema design", "design pattern", "clean code", "clean architecture", "clean cache", "design a multi-agent", "simple function", "stylesheet error"]
+    },
+    "product-image-qa": {
+      "path": "skills/mak/references/product-image-qa.md",
+      "status": "active",
+      "menu": "shop products and their photos: cropped, blurry or wrong pictures, other brands' logos, wrong details on the product page, adding new products",
+      "trigger_phrases": ["check all product images", "product image", "product images", "gallery image", "contact sheet", "third party logo", "cut sleeve", "mismatched gallery", "pdp gallery", "object-contain", "product ki tasveerein", "product ki tasveer", "tasveerein check", "tasveer check", "product photo", "product pic", "product picture", "wrong photo", "wrong image", "wrong picture", "cut off", "white background", "background remove", "remove background", "naye product", "naya product", "nayi product", "nai product", "new product", "add product", "upload product", "product detail page", "product details", "product catalog", "product shoot", "product ki photo"],
+      "strong_keywords": ["cropped", "cropping", "blurry", "blurred", "pixelated", "watermark"],
+      "keywords": ["image", "photo", "sku", "gallery", "pdp", "resolution", "contrast", "crop", "logo", "copyright", "contact sheet", "tasveer", "product", "products", "picture", "pic", "crooked", "label", "sleeve", "belt", "cut", "zoom", "catalog", "catalogue", "jacket", "wallet", "bag", "shoes", "thumbnail", "background", "angle", "colour", "color", "wrong", "variant", "listing", "detail", "stretched", "quality", "half"],
+      "delegated_skills": ["web-qa"],
+      "intent_tags": ["audit_research", "fix_verify"],
+      "negative_terms": ["sql", "docker", "migration", "recipe", "docker image", "container image", "iso image", "disk image", "product manager", "product owner", "product roadmap", "logo design", "background job", "background service", "background worker", "background task"]
+    },
+    "performance-playbook": {
+      "path": "skills/mak/references/performance-playbook.md",
+      "status": "active",
+      "menu": "speed: slow pages, slow phone experience, heavy bundles, slow API or queries, caching, Core Web Vitals",
+      "trigger_phrases": ["slow on mobile", "site is slow", "page speed", "lighthouse mobile", "vercel image", "image optimization limit", "slow phone", "core web vitals", "takes forever", "takes too long", "take too long", "long time to load", "load time", "loading time", "loads slowly", "slow to load", "slow loading", "site lag", "page lag", "website lag", "lag karti", "lag karta", "lag hoti", "lag hota", "seconds to load", "first load", "too heavy", "time to first byte", "memory leak", "high cpu", "page weight", "bundle size"],
+      "strong_keywords": ["slow", "slower", "sluggish", "laggy", "lagging", "lags", "latency", "lighthouse", "pagespeed", "lcp", "cls", "inp", "ttfb", "caching", "slowness"],
+      "keywords": ["sust", "dhimi", "performance", "perf", "mobile", "webp", "avif", "lazy load", "redis", "n+1", "cdn", "brotli", "cloudinary", "cloudflare", "vercel", "skeleton", "virtualization", "speed", "fast", "faster", "quick", "quickly", "load", "loading", "heavy", "delay", "seconds", "minutes", "phone", "timeout", "lazy", "bundle", "compress", "compression", "optimize", "optimise", "freeze", "hang", "spinner", "blank", "wait", "waiting", "cache", "image size", "abandon", "bounce"],
+      "delegated_skills": ["backend-performance", "wp-performance", "nextjs-typescript-engineering", "performance-reviewer"],
+      "intent_tags": ["fix_verify", "audit_research"],
+      "negative_terms": ["recipe", "poem", "customs", "slow cooker", "slow motion", "load balancer config", "laptop", "disk space", "c drive"]
+    },
+    "free-first-advisor": {
+      "path": "skills/mak/references/free-first-advisor.md",
+      "status": "active",
+      "menu": "saving money: free or cheaper tools, hosting, APIs and services, and when paying is really needed",
+      "trigger_phrases": ["free tier", "free alternative", "free-first", "zero budget", "no paid tool", "hosting cost", "free hosting", "for free", "free mein", "free me", "free plan", "free version", "free option", "free tool", "no budget", "low budget", "cheaper alternative", "cheaper option", "cheap hosting", "paid plan", "monthly bill", "monthly cost", "monthly fee", "too expensive", "save money", "open source alternative", "credit card", "subscription cost"],
+      "strong_keywords": ["freemium"],
+      "keywords": ["free", "hobby", "pricing", "budget", "cloudinary", "cloudflare pages", "vercel", "hubspot free", "buffer free", "free-for-dev", "public-apis", "cost", "cheap", "cheaper", "expensive", "money", "plan", "subscription", "bill", "pay", "paid", "paying", "afford", "alternative", "hosting", "saving", "zero cost", "trial", "tool", "service", "month", "dollar", "license"],
+      "delegated_skills": ["deployment-environments-and-edge"],
+      "intent_tags": ["audit_research", "build"],
+      "negative_terms": ["recipe", "poem", "disk space", "free space", "free shipping", "free delivery", "free memory", "feel free", "royalty", "price on request", "payment gateway", "stripe"]
+    },
+    "cms-playbooks": {
+      "path": "skills/mak/references/cms-playbooks.md",
+      "status": "active",
+      "menu": "safe content, template or upgrade work on an existing Umbraco, Sitecore, WordPress, Sanity, Contentful, Strapi or AEM site",
+      "trigger_phrases": ["umbraco site", "sitecore site", "sanity studio", "contentful model", "strapi api", "aem crx", "existing cms", "content editor", "document type", "backoffice", "page template", "content model", "content type", "cms upgrade", "publish from the cms", "dictionary item"],
+      "strong_keywords": ["umbraco", "sitecore", "wordpress", "sanity", "contentful", "strapi", "aem", "cms", "unicorn", "helix", "groq", "kentico"],
+      "keywords": ["crx", "editor", "template", "migration", "upgrade", "plugin", "media library", "publish", "page", "field", "block"],
+      "delegated_skills": ["umbraco-delivery-conventions", "sitecore-helix-unicorn", "wordpress-router", "cms-content-modeling", "repository-onboarding"],
+      "intent_tags": ["build", "fix_verify", "audit_research"],
+      "negative_terms": ["recipe", "poem", "sanity check", "sanity test", "sanity-check", "content type header", "content-type header", "content type application", "mime type", "request header", "httpclient", "postasjsonasync"]
+    },
+    "marketing-social-automation": {
+      "path": "skills/mak/references/marketing-social-automation.md",
+      "status": "active",
+      "menu": "social pages and business accounts, posting calendar, ads drafts, WhatsApp replies, analytics and tag setup, which account exists where",
+      "trigger_phrases": ["meta business suite", "set up meta", "set up gtm", "whatsapp business", "whatsapp bot", "whatsapp automation", "whatsapp business api", "post calendar", "ad draft", "hubspot free", "datalayer", "google business profile", "social media", "facebook page", "instagram page", "business page", "business profile", "business account", "linkedin page", "youtube channel", "posting schedule", "schedule posts", "google ads", "meta ads", "facebook ads", "run ads", "ad campaign", "marketing campaign", "tag manager", "google analytics", "event tracking", "conversion tracking", "social account", "which accounts", "broadcast message", "meta developer", "facebook developer", "click to chat"],
+      "strong_keywords": ["whatsapp", "instagram", "facebook", "linkedin", "tiktok", "youtube", "twitter", "pinterest", "gtm", "ga4", "hubspot", "ads", "advertising", "hashtag", "followers", "pixel", "telegram"],
+      "keywords": ["meta", "datalayer", "social", "calendar", "sitemap", "gbp", "search console", "post", "posts", "account", "accounts", "channel", "channels", "page", "schedule", "campaign", "audience", "analytics", "tracking", "tag", "event", "promote", "promotion", "marketing", "brand", "automation", "chatbot", "reply", "message", "engagement", "weekly", "newsletter"],
+      "delegated_skills": ["content-engine", "brand-voice", "copywriting", "emails", "conversion-tracking"],
+      "intent_tags": ["build", "external_write", "audit_research"],
+      "negative_terms": ["sql", "docker", "c#", "goroutine", "thread safe", "rabbitmq", "kafka", "meta tag", "meta description", "event handler", "event loop", "domain event", "blog post api", "http post", "post request", "post call", "post method", "post endpoint", "facebook login", "webhook signature", "iframe", "embed", "video player"]
+    },
+    "outreach-and-lead-gen": {
+      "path": "skills/mak/references/outreach-and-lead-gen.md",
+      "status": "active",
+      "menu": "finding business buyers or clients and drafting the first message: wholesale, importers, corporate gifts, freelance clients",
+      "trigger_phrases": ["corporate-gifting buyers", "corporate gifting", "find buyers", "wholesale outreach", "oem buyers", "lead gen", "cold outreach", "suppression list", "send window", "find clients", "find customers", "get clients", "new clients", "potential buyers", "potential clients", "bulk order", "bulk buyer", "cold message", "cold call", "follow up email", "sales email", "introduction email", "intro email", "email to companies", "buyer list", "corporate gift", "trade fair", "trade show", "export buyers", "freelance clients", "client dhoondo"],
+      "strong_keywords": ["outreach", "buyer", "importer", "distributor", "wholesaler", "wholesale", "reseller", "b2b", "prospect", "prospecting", "retailer", "stockist", "boutique"],
+      "keywords": ["lead", "gifting", "oem", "cold email", "decision-maker", "deliverability", "warmup", "opt-out", "sellbird", "kharidaar", "leads", "client", "clients", "bulk", "corporate", "gift", "sell", "sales", "pitch", "introduce", "introduction", "follow-up", "company", "companies", "hr", "export"],
+      "delegated_skills": ["emails", "copywriting", "market-research"],
+      "intent_tags": ["build", "external_write", "audit_research"],
+      "negative_terms": ["sql", "docker", "umbraco", "team lead", "tech lead", "lead developer", "standup", "lead time", "sales tax", "sales report", "email validation", "client side", "client component", "http client"]
+    },
+    "multi-agent-designer": {
+      "path": "skills/mak/references/multi-agent-designer.md",
+      "status": "active",
+      "menu": "planning a system where several AI agents work together: roles, handoffs, budgets, retries, approval points",
+      "trigger_phrases": ["design a multi-agent system", "multi-agent system", "agent architecture", "subagent handoff", "agent budget", "multiple agents", "several agents", "ai agents", "team of agents", "agent team", "agents talk to each other", "agent workflow", "agent system", "autonomous agents", "agent roles", "agentic workflow", "agentic system", "supervisor agent", "reviewer agent", "one agent", "one bot", "several bots", "multiple bots", "ai team", "passing work", "pass the work", "passes the work", "hand over to the next", "hands over", "ek agent", "doosra agent", "ek ai", "doosra ai", "ek doosre ko kaam"],
+      "strong_keywords": ["multi-agent", "multiagent", "subagent", "subagents", "agentic", "langgraph", "crewai", "autogen"],
+      "keywords": ["orchestrator", "handoff", "escalation", "retries", "budgets", "evals", "agent", "agents", "ai", "llm", "orchestrate", "coordinate", "autonomous", "pipeline", "roles", "role", "workflow", "bots", "planner", "reviewer", "claude", "handover", "delegate"],
+      "delegated_skills": ["planner", "principal-architect", "architecture-decision-records"],
+      "intent_tags": ["build", "audit_research"],
+      "negative_terms": ["recipe", "poem", "travel agent", "estate agent", "user agent", "user-agent", "shipping agent", "clearing agent", "customs agent", "insurance agent", "real estate"]
+    },
+    "video-and-media-production": {
+      "path": "skills/mak/references/video-and-media-production.md",
+      "status": "active",
+      "menu": "making or editing video: reels, shorts, promos, product clips, voiceover, captions, export sizes",
+      "trigger_phrases": ["promo video", "launch video", "video editing", "edit video", "voiceover sync", "aspect ratio export", "remotion to hyperframes", "render reel", "video reel", "youtube shorts", "instagram shorts", "make shorts", "shorts banao", "shorts video", "screen recording", "voice over", "talking head", "product demo video", "short film", "video clip", "video banao", "video banani", "video script"],
+      "strong_keywords": ["video", "reel", "reels", "clip", "voiceover", "subtitle", "footage", "vlog", "teaser", "trailer", "storyboard", "ffmpeg", "remotion", "narration", "podcast", "animatic", "mp4"],
+      "keywords": ["hyperframes", "tts", "caption", "slideshow", "brag", "16:9", "9:16", "captions", "subtitles", "audio", "voice", "record", "recording", "edit", "editing", "tiktok", "youtube", "story", "stories", "music", "script", "scene", "frame", "export", "vertical", "cut", "seconds"],
+      "delegated_skills": ["content-engine", "copywriting", "brand-voice", "frontend-design"],
+      "intent_tags": ["build", "audit_research"],
+      "negative_terms": ["sql", "database", "umbraco", "customs", "video player", "video element", "video tag", "video component", "video call", "video conference", "video card", "webrtc", "iframe", "embed", "hls", "streaming server", "table caption", "figure caption", "clip-path", "clip path", "video upload api"]
+    },
+    "system-and-workspace-cleanup": {
+      "path": "skills/mak/references/system-and-workspace-cleanup.md",
+      "status": "active",
+      "menu": "the laptop itself: full disk, temp files, caches, old or duplicate folders",
+      "trigger_phrases": ["free disk space", "laptop cleanup", "clean cache", "clear cache", "workspace cleanup", "system cleanup", "bloat audit", "duplicate folders", "c drive", "d drive", "disk full", "storage full", "hard disk", "hard drive", "low on space", "free up space", "laptop slow", "laptop is slow", "laptop hang", "computer slow", "temp files", "old files", "junk files", "duplicate files", "unused files", "node_modules", "recycle bin", "large files", "big files", "old projects"],
+      "strong_keywords": ["declutter", "bloat", "bloated"],
+      "keywords": ["cleanup", "clean", "cache", "disk", "nuget", "rembg", "screamingfrog", "stale", "temp", "space", "laptop", "computer", "pc", "windows", "drive", "storage", "files", "folder", "folders", "delete", "remove", "old", "duplicate", "junk", "unused", "large", "full", "gb", "downloads", "backup"],
+      "delegated_skills": [],
+      "intent_tags": ["audit_research", "fix_verify"],
+      "negative_terms": ["sql", "recipe", "poem", "css", "clean code", "clean architecture", "clean look", "clean design", "google drive", "white space", "blob storage", "s3", "database", "memory leak", "delete record", "windows service", "nuget", "npm package", "unused package", "unused dependency", "unused import", "unused variable", "unused css", "unused code", "dead code"]
+    },
+    "seerah-research-and-dawah": {
+      "path": "skills/mak/references/seerah-research-and-dawah.md",
+      "status": "active",
+      "menu": "Seerah book, lessons and lectures with sources; answers to atheism, liberalism, secularism and other doubts of students",
+      "trigger_phrases": ["seerah book", "seerat un nabi", "seerat ki kitab", "dars e seerah", "dars e seerat", "life of the prophet", "life of prophet", "khatm e nabuwwat", "islamic history", "existence of god", "god exist", "khuda ka wujood", "islamic answer", "study circle"],
+      "strong_keywords": ["seerah", "hadith", "quran", "qur'an", "tafseer", "tafsir", "atheism", "atheist", "secularism", "secular", "liberalism", "feminism", "orientalist", "orientalism", "dawah", "dawat", "sunnah", "sahaba", "sahabi", "ghazwa", "fitna", "fitnah", "prophet", "islam", "islamic", "muslim", "muslims", "deen", "aqeedah", "nabuwwat", "scientism", "postmodernism", "islamophobia", "nabi", "rasool", "rasul", "mazhab"],
+      "keywords": ["book", "chapter", "lecture", "lesson", "doubt", "objection", "question", "answer", "citation", "reference", "religion", "religious", "belief", "faith", "god", "khuda", "ideology", "propaganda", "philosophy", "scholar", "university", "student", "liberal", "western", "morality"],
+      "delegated_skills": ["deep-research", "scientific-thinking-literature-review", "research-ops", "doc-coauthoring"],
+      "intent_tags": ["audit_research", "build"],
+      "negative_terms": ["recipe", "sql", "liberal arts degree", "student portal", "student management"]
+    },
+    "audit-sheet-ledger": {
+      "path": "skills/mak/references/audit-sheet-ledger.md",
+      "status": "active",
+      "menu": "a sheet, checklist, ticket list or long message with many points: every single row must be done and proven, nothing missed",
+      "trigger_phrases": ["every row", "each row", "all rows", "row by row", "har row", "excel sheet", "google sheet", "seo sheet", "audit sheet", "fix sheet", "issue list", "list of issues", "list of fixes", "list of changes", "punch list", "requirements list", "feedback list", "all points", "every point", "each point", "all items", "every item", "one by one", "ek ek karke", "ek ek kar ke", "reh gaya", "reh gayi", "reh gaye", "reh na jaye", "miss na ho", "sheet ke mutabiq", "sheet ke hisab", "nothing left", "left out", "ticket list"],
+      "strong_keywords": ["spreadsheet"],
+      "keywords": ["sheet", "sheets", "excel", "xlsx", "csv", "rows", "row", "checklist", "list", "points", "items", "tickets", "ticket", "pending", "remaining", "incomplete", "missed", "proof", "tracker", "complete", "track", "verified", "client", "status", "column", "tab"],
+      "delegated_skills": ["seo-audit", "qa-smoke-and-compare", "web-qa"],
+      "intent_tags": ["fix_verify", "audit_research"],
+      "negative_terms": ["freeze", "pivot", "vlookup", "xlookup", "formula", "macro", "conditional formatting", "cheat sheet", "style sheet", "stylesheet", "balance sheet", "bottom sheet", "sql", "parse csv", "csv parser", "import csv", "export to excel", "epplus", "closedxml", "pandas", "datagrid", "data grid", "linked list", "list component", "todo app"]
+    },
+    "website-workflow": {
+      "path": "skills/mak/references/website-workflow.md",
+      "status": "active",
+      "menu": "a whole website job: forms and buttons that must really work, launch checklist, before buying a domain, new site from start to finish",
+      "trigger_phrases": ["launch checklist", "before launch", "pre-launch", "prelaunch", "go live checklist", "buy a domain", "buying a domain", "before buying the domain", "buying the domain", "domain is not bought", "without a domain", "domain khareed", "domain lena", "new website", "website from scratch", "all forms", "every form", "every button", "all buttons", "contact form", "inquiry form", "enquiry form", "booking form", "appointment form", "form submit", "form not submitting", "button not working", "buttons not working", "broken form"],
+      "strong_keywords": [],
+      "keywords": ["form", "forms", "button", "buttons", "submit", "submission", "domain", "launch", "checkout", "booking", "enquiry", "inquiry", "click", "functionality", "end to end"],
+      "delegated_skills": ["web-qa", "webapp-testing", "qa-smoke-and-compare", "release-readiness", "feature-delivery"],
+      "intent_tags": ["fix_verify", "build", "audit_research"],
+      "negative_terms": ["google form", "windows form", "winforms", "form factor", "domain model", "domain event", "domain driven", "unit test", "submit button style"]
+    }
+  },
+  "skills": {
+    "api-security-audit": {
+      "synonyms": ["api auth", "audit api auth", "api authentication", "api authorization", "bola", "idor", "owasp api", "jwt auth", "rest security", "graphql security", "endpoint security", "broken object level", "pasted an api key", "pasted api key", "other users records", "other users data", "another user's record", "changing the id", "object ownership"],
+      "intent_tags": ["secret_security_incident", "audit_research"],
+      "negative_terms": ["logo", "leather", "excel", "poem", "recipe", "video", "slideshow", "landing page", "security guard", "security deposit", "social security"]
+    },
+    "security-assessment": {
+      "synonyms": ["security review", "threat model", "secret leak", "leaked api key", "exposed key", "compromised", "incident response", "vulnerability assessment", "penetration", "security audit", "pasted an api key", "pasted api key"],
+      "intent_tags": ["secret_security_incident", "audit_research"],
+      "negative_terms": ["marketing", "seo", "recipe", "logo", "security guard", "security deposit", "social security"]
+    },
+    "security-gate": {
+      "synonyms": ["security scan", "gitleaks", "semgrep", "trivy", "grype", "osv-scanner", "zap", "dast", "sast", "sca", "secret scan", "nuget audit", "container scan", "security gate"],
+      "intent_tags": ["secret_security_incident", "audit_research", "fix_verify"],
+      "negative_terms": ["marketing", "copywriting", "landing page", "security guard", "security deposit", "social security"]
+    },
+    "devsecops": {
+      "synonyms": ["ci security", "pipeline security", "sbom", "supply chain", "iac scan", "security automation", "release gate"],
+      "intent_tags": ["build", "audit_research"],
+      "negative_terms": ["marketing", "copywriting", "seo", "security guard", "security deposit", "social security"]
+    },
+    "security-reviewer": {
+      "synonyms": ["independent security review", "auth review", "owasp review", "diff security"],
+      "intent_tags": ["secret_security_incident", "audit_research"],
+      "negative_terms": ["marketing", "landing page", "recipe", "security guard", "security deposit", "social security"]
+    },
+    "database-engineering": {
+      "synonyms": ["slow sql", "slow sql query", "sql query", "sql optimization", "query optimization", "sql server", "missing index", "execution plan", "deadlock", "ef core query", "indexing", "database schema", "query slow", "sql slow"],
+      "intent_tags": ["fix_verify", "build", "audit_research"],
+      "negative_terms": ["wordpress", "seo", "landing page", "marketing", "blender"]
+    },
+    "postgres-patterns": {
+      "synonyms": ["postgres", "postgresql", "supabase", "rls", "row level security", "pg index", "explain analyze", "jsonb"],
+      "intent_tags": ["fix_verify", "build"],
+      "negative_terms": ["sitecore", "wordpress", "marketing", "seo"]
+    },
+    "database-migrations": {
+      "synonyms": ["schema migration", "ef migration", "prisma migration", "drizzle migration", "zero downtime migration", "backfill", "rename column", "rollback migration"],
+      "intent_tags": ["build", "fix_verify"],
+      "negative_terms": ["marketing", "seo", "landing page"]
+    },
+    "database-reviewer": {
+      "synonyms": ["review sql", "review migration", "sql diff", "index review", "transaction isolation"],
+      "intent_tags": ["audit_research"],
+      "negative_terms": ["marketing", "seo", "landing page"]
+    },
+    "backend-performance": {
+      "synonyms": ["slow query", "n+1", "n+1 query", "latency", "slow endpoint", "api slow", "throughput", "connection pool", "sync over async", "caching", "memory allocation", "profiling"],
+      "intent_tags": ["fix_verify", "audit_research"],
+      "negative_terms": ["landing page", "copywriting", "logo", "recipe"]
+    },
+    "frontend-design": {
+      "synonyms": ["landing page", "luxury landing page", "design a landing page", "hero section", "visual design", "typography", "aesthetic", "homepage design", "ui design", "redesign ui", "website design", "web design", "luxury website", "safha design"],
+      "intent_tags": ["build"],
+      "negative_terms": ["sql", "database", "migration", "sitemap", "hs code", "customs"]
+    },
+    "theme-factory": {
+      "synonyms": ["color palette", "theme", "brand palette", "font pairing", "style deck", "artifact theme", "visual theme"],
+      "intent_tags": ["build"],
+      "negative_terms": ["sql", "database", "auth", "docker", "shopify", "liquid"]
+    },
+    "copywriting": {
+      "synonyms": ["page copy", "homepage copy", "landing copy", "pricing page copy", "headline", "value proposition", "rewrite copy", "sales copy", "messaging"],
+      "intent_tags": ["build"],
+      "negative_terms": ["sql", "database", "docker", "migration"]
+    },
+    "copy-editing": {
+      "synonyms": ["proofread", "tighten copy", "edit copy", "polish text", "remove ai tells", "shorten paragraph"],
+      "intent_tags": ["fix_verify"],
+      "negative_terms": ["sql", "database", "docker", "photo", "photos", "picture", "pictures", "product image", "product images"]
+    },
+    "cro": {
+      "synonyms": ["conversion rate", "not converting", "more conversions", "lead form", "pricing conversion", "bounce rate", "landing page conversion"],
+      "intent_tags": ["audit_research", "fix_verify"],
+      "negative_terms": ["sql", "docker", "sitecore"]
+    },
+    "market-research": {
+      "synonyms": ["marketing strategy", "create a marketing strategy", "marketing plan", "go to market", "gtm strategy", "competitor analysis", "competitive analysis", "market sizing", "icp", "positioning", "target audience", "karobar strategy", "marketing ki strategy"],
+      "intent_tags": ["build", "audit_research"],
+      "negative_terms": ["sql", "ef core", "migration", "docker", "kubernetes", "unit test"]
+    },
+    "content-engine": {
+      "synonyms": ["content strategy", "social media plan", "social media calendar", "social calendar", "content calendar", "linkedin posts", "twitter thread", "x thread", "youtube script", "tiktok script", "newsletter plan", "repurpose content", "social posts", "marketing content"],
+      "intent_tags": ["build", "external_write"],
+      "negative_terms": ["sql", "database", "umbraco", "sitecore"]
+    },
+    "brand-voice": {
+      "synonyms": ["brand tone", "writing voice", "style profile", "voice guide", "tone of voice"],
+      "intent_tags": ["build"],
+      "negative_terms": ["sql", "docker", "auth"]
+    },
+    "article-writing": {
+      "synonyms": ["blog post", "long form article", "tutorial", "guide", "newsletter issue", "essay"],
+      "intent_tags": ["build"],
+      "negative_terms": ["sql", "docker", "migration"]
+    },
+    "emails": {
+      "synonyms": ["email sequence", "welcome email", "drip campaign", "onboarding email", "nurture flow", "win back email", "email marketing", "cold email sequence"],
+      "intent_tags": ["build", "external_write"],
+      "negative_terms": ["sql", "docker", "migration"]
+    },
+    "conversion-tracking": {
+      "synonyms": ["ga4", "gtm", "google tag manager", "meta pixel", "capi", "enhanced conversions", "missing conversions", "doubled conversions", "google ads tracking", "tiktok pixel"],
+      "intent_tags": ["fix_verify", "build", "audit_research"],
+      "negative_terms": ["sql", "docker", "migration"]
+    },
+    "seo": {
+      "synonyms": ["technical seo", "on-page seo", "core web vitals", "sitemap", "robots.txt", "keyword mapping", "search visibility", "seo optimization", "ranking"],
+      "intent_tags": ["build", "fix_verify", "audit_research"],
+      "negative_terms": ["sql", "docker", "ef core"]
+    },
+    "seo-audit": {
+      "synonyms": ["seo audit", "traffic drop", "not ranking", "canonical issue", "hreflang", "indexing issue", "crawl error", "gsc error"],
+      "intent_tags": ["audit_research", "fix_verify"],
+      "negative_terms": ["sql", "docker", "ef core"]
+    },
+    "schema": {
+      "synonyms": ["json-ld", "structured data", "rich results", "schema markup", "faq schema", "product schema", "review schema"],
+      "intent_tags": ["build", "fix_verify"],
+      "negative_terms": ["database schema", "sql schema", "ef core", "postgres"]
+    },
+    "programmatic-seo": {
+      "synonyms": ["pseo", "seo pages at scale", "location pages", "directory pages", "comparison pages", "thin pages"],
+      "intent_tags": ["build", "audit_research"],
+      "negative_terms": ["sql", "docker", "auth"]
+    },
+    "accessibility": {
+      "synonyms": ["wcag", "wcag 2.2", "aria", "screen reader", "keyboard navigation", "color contrast", "focus management", "a11y audit", "accessible ui"],
+      "intent_tags": ["build", "audit_research", "fix_verify"],
+      "negative_terms": ["sql", "docker", "customs"]
+    },
+    "a11y-architect": {
+      "synonyms": ["accessibility architect", "wcag compliance review", "design system a11y"],
+      "intent_tags": ["audit_research", "build"],
+      "negative_terms": ["sql", "docker", "customs"]
+    },
+    "nextjs-typescript-engineering": {
+      "synonyms": ["next.js", "nextjs", "next js", "app router", "server components", "server actions", "react", "typescript", "rsc", "isr", "hydration error", "nextjs performance"],
+      "intent_tags": ["build", "fix_verify", "audit_research"],
+      "negative_terms": ["umbraco", "sitecore", "wordpress", "net48", "razor"]
+    },
+    "dotnet-enterprise-engineering": {
+      "synonyms": [".net", "dotnet", "asp.net core", "net 8", "net 10", "minimal api", "ef core", "dapper", "redis", "rabbitmq", "background service", "middleware"],
+      "intent_tags": ["build", "fix_verify", "audit_research"],
+      "negative_terms": ["wordpress", "php", "sitecore net48", "nextjs"]
+    },
+    "dotnet-patterns": {
+      "synonyms": ["dependency injection", "async await", "idiomatic csharp", "options pattern", "cancellationtoken"],
+      "intent_tags": ["build", "audit_research"],
+      "negative_terms": ["wordpress", "php", "nextjs"]
+    },
+    "csharp-testing": {
+      "synonyms": ["xunit", "fluentassertions", "moq", "webapplicationfactory", "csharp unit test", "dotnet test"],
+      "intent_tags": ["build", "fix_verify"],
+      "negative_terms": ["playwright", "vitest", "pytest", "wordpress"]
+    },
+    "csharp-reviewer": {
+      "synonyms": ["csharp bug", "c# async", "c# review", "nullability", "disposal", "async bug", "c# diff"],
+      "intent_tags": ["audit_research", "fix_verify"],
+      "negative_terms": ["wordpress", "php", "nextjs"]
+    },
+    "umbraco-specialist": {
+      "synonyms": ["umbraco", "umbraco 13", "umbraco 17", "umbraco composer", "examine index", "block list", "block grid", "modelsbuilder", "usync"],
+      "intent_tags": ["build", "fix_verify", "audit_research"],
+      "negative_terms": ["wordpress", "gutenberg", "sitecore", "shopify", "unicorn"]
+    },
+    "umbraco-delivery-conventions": {
+      "synonyms": ["umbraco conventions", "umbraco upgrade", "umbraco architecture", "umbraco document type", "umbraco controller"],
+      "intent_tags": ["build", "audit_research"],
+      "negative_terms": ["wordpress", "sitecore", "shopify"]
+    },
+    "umbraco-version-guard": {
+      "synonyms": ["umbraco version", "umbraco major", "umbraco 17 vs 13"],
+      "intent_tags": ["audit_research"],
+      "negative_terms": ["wordpress", "sitecore"]
+    },
+    "sitecore-helix-unicorn": {
+      "synonyms": ["sitecore", "sitecore 10", "unicorn", "unicorn serialization", "helix", "scs", "sitecore content serialization", "jss react"],
+      "intent_tags": ["build", "fix_verify", "audit_research"],
+      "negative_terms": ["umbraco", "wordpress", "gutenberg", "shopify"]
+    },
+    "sitecore-specialist": {
+      "synonyms": ["sitecore developer", "sitecore rendering", "sitecore patch", "config patch", "helix module"],
+      "intent_tags": ["build", "fix_verify"],
+      "negative_terms": ["umbraco", "wordpress", "shopify"]
+    },
+    "wordpress-router": {
+      "synonyms": ["wordpress", "wp site", "wp theme", "wp plugin", "gutenberg"],
+      "intent_tags": ["build", "fix_verify", "audit_research"],
+      "negative_terms": ["umbraco", "sitecore", "nextjs", "dotnet", "blender", "shopify", "liquid"]
+    },
+    "wp-plugin-development": {
+      "synonyms": ["wordpress plugin", "wp hook", "settings api", "wordpress nonce", "wp activation"],
+      "intent_tags": ["build", "fix_verify"],
+      "negative_terms": ["umbraco", "sitecore", "nextjs", "shopify", "liquid"]
+    },
+    "wp-block-development": {
+      "synonyms": ["gutenberg block", "block.json", "dynamic block", "render.php", "wordpress block"],
+      "intent_tags": ["build"],
+      "negative_terms": ["umbraco", "sitecore", "shopify", "liquid"]
+    },
+    "wp-block-themes": {
+      "synonyms": ["theme.json", "block theme", "full site editing", "site editor", "fse"],
+      "intent_tags": ["build"],
+      "negative_terms": ["umbraco", "sitecore", "shopify", "liquid"]
+    },
+    "wp-rest-api": {
+      "synonyms": ["register_rest_route", "wp rest", "wordpress rest api", "wp_rest_controller"],
+      "intent_tags": ["build", "fix_verify"],
+      "negative_terms": ["umbraco", "sitecore", "dotnet", "shopify"]
+    },
+    "wp-performance": {
+      "synonyms": ["wordpress slow", "autoloaded options", "wp object cache", "wp cron", "wp-cli profile"],
+      "intent_tags": ["fix_verify", "audit_research"],
+      "negative_terms": ["umbraco", "sitecore", "sql server", "shopify"]
+    },
+    "wp-wpcli-and-ops": {
+      "synonyms": ["wp-cli", "wp search-replace", "wp db export", "multisite"],
+      "intent_tags": ["fix_verify", "build"],
+      "negative_terms": ["umbraco", "sitecore", "shopify"]
+    },
+    "web-qa": {
+      "synonyms": ["smoke test", "smoke crawl", "broken links", "broken images", "console errors", "compare two urls", "uat vs prod", "pixel diff", "qa url"],
+      "intent_tags": ["audit_research", "fix_verify"],
+      "negative_terms": ["sql", "customs", "recipe"]
+    },
+    "qa-smoke-and-compare": {
+      "synonyms": ["verify deployment", "verify migration", "compare old vs new", "local vs live", "qa compare"],
+      "intent_tags": ["audit_research", "fix_verify"],
+      "negative_terms": ["sql", "customs", "recipe"]
+    },
+    "webapp-testing": {
+      "synonyms": ["playwright local", "test local web app", "browser screenshot", "ui behavior test"],
+      "intent_tags": ["fix_verify", "audit_research"],
+      "negative_terms": ["sql", "customs"]
+    },
+    "e2e-testing": {
+      "synonyms": ["playwright e2e", "page object model", "flaky test", "end to end test", "e2e test"],
+      "intent_tags": ["build", "fix_verify"],
+      "negative_terms": ["sql", "customs", "seo"]
+    },
+    "deployment-environments-and-edge": {
+      "synonyms": ["works locally fails uat", "azure front door", "cdn", "waf", "forwarded headers", "allowed hosts", "csp", "cors", "oidc redirect", "recaptcha domain", "backoffice exposure", "staging vs prod", "go live config"],
+      "intent_tags": ["fix_verify", "external_write", "audit_research"],
+      "negative_terms": ["recipe", "leather", "seo copy"]
+    },
+    "release-readiness": {
+      "synonyms": ["ready to release", "pre-release checklist", "before release", "go live checklist", "release audit"],
+      "intent_tags": ["external_write", "audit_research"],
+      "negative_terms": ["recipe", "blog post"]
+    },
+    "bugfix-and-debugging": {
+      "synonyms": ["bug fix", "fix bug", "failing test", "reproduce bug", "regression fix", "masla theek", "bug theek"],
+      "intent_tags": ["fix_verify"],
+      "negative_terms": ["marketing", "seo copy", "recipe"]
+    },
+    "debugging-and-root-cause": {
+      "synonyms": ["root cause", "flaky behavior", "incident debug", "isolate failure", "hypothesis"],
+      "intent_tags": ["fix_verify"],
+      "negative_terms": ["marketing", "seo copy"]
+    },
+    "tdd-workflow": {
+      "synonyms": ["test first", "red green refactor", "failing test first", "vitest", "jest", "pytest", "tdd"],
+      "intent_tags": ["build", "fix_verify"],
+      "negative_terms": ["marketing", "seo", "recipe"]
+    },
+    "feature-delivery": {
+      "synonyms": ["new feature", "end to end feature", "build module", "extend feature", "deliver feature"],
+      "intent_tags": ["build"],
+      "negative_terms": ["recipe", "customs"]
+    },
+    "repository-onboarding": {
+      "synonyms": ["unfamiliar repo", "explore codebase", "map repository", "new codebase", "understand repo", "onboard repo"],
+      "intent_tags": ["audit_research"],
+      "negative_terms": ["marketing", "recipe"]
+    },
+    "api-design": {
+      "synonyms": ["rest api design", "endpoint naming", "status codes", "pagination", "api versioning", "rate limiting", "error response format"],
+      "intent_tags": ["build", "audit_research"],
+      "negative_terms": ["auth audit", "bola", "wordpress", "recipe"]
+    },
+    "backend-patterns": {
+      "synonyms": ["node api", "express api", "nextjs api route", "server side patterns"],
+      "intent_tags": ["build"],
+      "negative_terms": ["umbraco", "sitecore", "wordpress", "recipe"]
+    },
+    "customs-trade-compliance": {
+      "synonyms": ["hs code", "hts code", "tariff", "incoterms", "commercial invoice", "export compliance", "customs audit", "leather export", "usmca", "rcep", "duty"],
+      "intent_tags": ["audit_research", "build"],
+      "negative_terms": ["sql", "nextjs", "wordpress", "umbraco"]
+    },
+    "logistics-exception-management": {
+      "synonyms": ["freight claim", "shipment delay", "damaged cargo", "carrier dispute", "shortage", "delivery exception", "logistics"],
+      "intent_tags": ["fix_verify", "audit_research"],
+      "negative_terms": ["sql", "nextjs", "wordpress"]
+    },
+    "inventory-demand-planning": {
+      "synonyms": ["demand forecasting", "safety stock", "reorder point", "abc xyz", "replenishment", "markdown timing", "inventory optimization"],
+      "intent_tags": ["build", "audit_research"],
+      "negative_terms": ["sql", "nextjs", "wordpress"]
+    },
+    "deep-research": {
+      "synonyms": ["deep dive", "cited report", "competitive research", "due diligence", "multi source research", "tehqiq report"],
+      "intent_tags": ["audit_research"],
+      "negative_terms": ["bug fix", "sql query", "css"]
+    },
+    "research-ops": {
+      "synonyms": ["fresh facts", "current evidence", "evidence comparison", "fact check"],
+      "intent_tags": ["audit_research"],
+      "negative_terms": ["bug fix", "sql query"]
+    },
+    "scientific-thinking-literature-review": {
+      "synonyms": ["literature review", "systematic review", "academic papers", "citation synthesis", "scholarly"],
+      "intent_tags": ["audit_research"],
+      "negative_terms": ["sql query", "landing page", "umbraco"]
+    },
+    "figma-to-component": {
+      "synonyms": ["figma link", "figma frame", "design to code", "figma component", "extract design tokens"],
+      "intent_tags": ["build"],
+      "negative_terms": ["sql", "customs", "backend"]
+    },
+    "architecture-decision-records": {
+      "synonyms": ["adr", "record decision", "architecture decision", "trade-offs doc", "docs/adr"],
+      "intent_tags": ["build", "audit_research"],
+      "negative_terms": ["recipe", "seo", "marketing"]
+    },
+    "doc-coauthoring": {
+      "synonyms": ["write spec", "proposal doc", "technical spec", "decision doc", "coauthor doc", "prd"],
+      "intent_tags": ["build"],
+      "negative_terms": ["sql query", "bug fix"]
+    },
+    "independent-code-review": {
+      "synonyms": ["code review", "review diff", "pr review", "review changes"],
+      "intent_tags": ["audit_research"],
+      "negative_terms": ["marketing", "seo", "recipe"]
+    },
+    "context-budget": {
+      "synonyms": ["context window", "token bloat", "context audit", "too many tokens", "skill bloat"],
+      "intent_tags": ["audit_research"],
+      "negative_terms": ["marketing", "sql", "seo"]
+    },
+    "strategic-compact": {
+      "synonyms": ["compact context", "compaction", "context limit"],
+      "intent_tags": ["audit_research"],
+      "negative_terms": ["marketing", "sql", "seo"]
+    },
+    "performance-reviewer": {
+      "synonyms": ["performance review", "profiling review", "web vitals review", "allocation review"],
+      "intent_tags": ["audit_research"],
+      "negative_terms": ["marketing", "customs", "recipe"]
+    },
+    "cms-content-modeling": {
+      "synonyms": ["content model", "content modeling", "content modelling", "content type in", "document type", "headless cms", "strapi", "sanity", "contentful"],
+      "negative_terms": ["content type header", "content-type header", "sanity check", "sanity test"]
+    }
+  }
+}

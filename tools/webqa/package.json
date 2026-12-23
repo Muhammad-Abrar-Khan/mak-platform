@@ -1,0 +1,13 @@
+{
+  "name": "webqa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Passive read-only website QA: smoke crawl and two-URL compare (Playwright, axe-core, pixelmatch). Pinned versions.",
+  "dependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "pixelmatch": "8.0.0",
+    "playwright": "1.65.1",
+    "pngjs": "7.0.0"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema": 2,
+  "_note": "Enforced policy for tools/policy-check.py plus Level-2 scoped access entries. Permission to visit a site is not permission to modify its data. Store credential REFERENCES (env var names) only, never values.",
+  "tiers": {
+    "read_only": {
+      "description": "Inspect files, run read-only checks/scans/evals, query status.",
+      "allow_write": false,
+      "allow_external": false,
+      "require_approval_token": false,
+      "blocked_when_pause_file": false,
+      "budgets": {
+        "max_steps": 30,
+        "max_wall_seconds": 300,
+        "max_retries": 2
+      }
+    },
+    "draft_internal": {
+      "description": "Create/edit internal drafts, code, tests, reports inside authorized repo paths.",
+      "allow_write": true,
+      "allow_external": false,
+      "require_approval_token": false,
+      "blocked_when_pause_file": false,
+      "budgets": {
+        "max_steps": 60,
+        "max_wall_seconds": 900,
+        "max_retries": 3
+      }
+    },
+    "external_write": {
+      "description": "Outward-facing actions: email, posts, publishing, deploys, remote git/PR/API mutations.",
+      "allow_write": true,
+      "allow_external": true,
+      "require_approval_token": true,
+      "blocked_when_pause_file": true,
+      "budgets": {
+        "max_steps": 15,
+        "max_wall_seconds": 300,
+        "max_retries": 1
+      }
+    }
+  },
+  "protected_paths": [
+    "tools/git-safety-gate.py",
+    "tools/sync.py",
+    "tools/mak-approve.py",
+    "rules/global-git-safety.md",
+    "hosts/",
+    "platform-manifest.json",
+    "config/outbound-policy.json",
+    "registry/mak-scopes.json",
+    "state/",
+    "logs/gate-audit.jsonl",
+    "tests/routing_holdout.json"
+  ],
+  "entries": [
+    {
+      "example_do_not_use": true,
+      "hostname": "staging.example.com",
+      "paths": ["/*"],
+      "operations": ["read", "smoke-test"],
+      "environment": "staging",
+      "credential_ref": "ENV_VAR_NAME_ONLY",
+      "review_by": "2027-01-31"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "security-gate-skill",
+  "repository": "https://github.com/mtalhaamin/Security-Gate-Skill",
+  "owner": "Muhammad Talha (mtalhaamin)",
+  "license": "MIT",
+  "tag": null,
+  "commit": "db76c721a0f301863b8394548cfb6824e87bbc90",
+  "commit_date": "2026-11-17T19:25:18+05:00",
+  "vendored_on": "2026-11-18",
+  "selected_skills": [
+    "security-gate"
+  ],
+  "selected_agents": [],
+  "not_adopted": {
+    "install-skill.mjs": "not used: sync.py installs skills (the installer deletes and replaces destination folders)",
+    "docs/, .github/": "not needed at runtime"
+  },
+  "security_review": {
+    "status": "REVIEWED_STATIC",
+    "notes": "Static review 2026-11-17: Node built-ins only; scanners run in version-pinned official Docker images with the project mounted read-only; Semgrep --metrics=off; DAST restricted to localhost/*.localhost/*.test unless host explicitly allowed; --dast-auto/--dast-start run project code (SKILL.md requires asking first); Docker socket mounted only for local image scans; no instruction-override text found.",
+    "executed_third_party_code": false
+  },
+  "destinations": {
+    "claude": "~/.claude/skills, ~/.claude/agents",
+    "antigravity": "~/.gemini/config/skills, plugin ai-engineering-platform/agents"
+  },
+  "update_policy": "Manual. Pin by commit; diff gate.mjs and image pins before updating.",
+  "files_sha256": {
+    "skills\\security-gate\\SKILL.md": "52c8fad08d09c4c01fcf497593e6c3b8d50a663131bf978c23cce1f777e5715c",
+    "skills\\security-gate\\references\\ignore.example.json": "0b8e6bf797b82a86f82e4fa60a4a590bf0bc4e608adea728b2d4c705394741e7",
+    "skills\\security-gate\\references\\tools.md": "058306d77e9dad766df49ba5713423de38ebe106069e25499ccd7509831d7cf9",
+    "skills\\security-gate\\scripts\\app-start.mjs": "d70c10cef1cdd4172d6f1a097ba7c2aff7e7c5c06646d0c9878b6712738346ca",
+    "skills\\security-gate\\scripts\\gate.mjs": "5cee50e4e2c63c28904f61e9c0bd359bdb179e3ef4ca7af259da4314b531855d",
+    "skills\\security-gate\\scripts\\gate.selftest.mjs": "e3424c9e540c34cbb64ad857284ec77c4964a6afc7420cf2f36fd709a5f69107",
+    "skills\\security-gate\\scripts\\report-pdf.mjs": "e9316523df81d00d90a105d557ffd2a854dd598ead96eb46d744ea39c2eba3fa"
+  }
+}

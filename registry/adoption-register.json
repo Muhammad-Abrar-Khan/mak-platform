@@ -1,0 +1,232 @@
+{
+  "updated": "2026-11-18",
+  "items": [
+    {
+      "component": "ecc",
+      "kind": "external-source",
+      "url": "https://github.com/affaan-m/ECC",
+      "owner": "Affaan Mustafa",
+      "license": "MIT",
+      "pinned": "v2.2.3 c05b2d6614f62f6db0047669aa4eefb223d478f9",
+      "status": "INSTALLED_SELECTIVE",
+      "selected": "26 skills, 4 agents",
+      "security_review": "REVIEWED_STATIC",
+      "notes": "Installer, hooks, memory vault, rules and 70+ irrelevant skills not adopted. npm integrity recorded: sha512-2xDcL0lC...",
+      "update_policy": "manual: diff + re-review"
+    },
+    {
+      "component": "anthropic-skills",
+      "kind": "external-source",
+      "url": "https://github.com/anthropics/skills",
+      "owner": "Anthropic",
+      "license": "Apache-2.0",
+      "pinned": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064",
+      "status": "INSTALLED_SELECTIVE",
+      "selected": "webapp-testing, frontend-design",
+      "security_review": "REVIEWED_STATIC",
+      "notes": "mcp-builder deferred (external API scripts)",
+      "update_policy": "manual: diff + re-review"
+    },
+    {
+      "component": "security-gate-skill",
+      "kind": "external-source",
+      "url": "https://github.com/mtalhaamin/Security-Gate-Skill",
+      "owner": "Muhammad Talha",
+      "license": "MIT",
+      "pinned": "db76c721a0f301863b8394548cfb6824e87bbc90",
+      "status": "INSTALLED",
+      "selected": "security-gate",
+      "security_review": "REVIEWED_STATIC",
+      "notes": "Docker images pinned by tag; first run pulls ~530 MB (awaiting user OK); DAST local-only",
+      "update_policy": "manual: diff + re-review"
+    },
+    {
+      "component": "obra/superpowers",
+      "kind": "external-review",
+      "license": "MIT",
+      "ref": "22f0b46 (2026-11-03)",
+      "decision": "REFERENCE_ONLY",
+      "notes": "Skills tell the agent to commit/push/merge; SessionStart hook injects forceful text each session; image beacon in companion server (opt-out env). Overlaps tdd/debug/review skills. Ideas worth mining by hand: receiving-code-review, root-cause-tracing, writing-good-tests.",
+      "reviewed_on": "2026-11-18",
+      "review_depth": "static skim by read-only subagent; not a full audit; nothing executed"
+    },
+    {
+      "component": "mattpocock/skills",
+      "kind": "external-review",
+      "license": "MIT",
+      "ref": "5863806 (2026-11-12)",
+      "decision": "TRIAL_PENDING",
+      "notes": "No hooks/MCP/telemetry. Candidates (not yet vendored): grill-me/grilling, domain-modeling, codebase-design, handoff, writing-for-agents. Skip skills that commit or open PRs (implement, implement-spec, pr, triage). git-guardrails hook is a benign example.",
+      "reviewed_on": "2026-11-18",
+      "review_depth": "static skim by read-only subagent; not a full audit; nothing executed"
+    },
+    {
+      "component": "thedotmack/claude-mem",
+      "kind": "external-review",
+      "license": "Apache-2.0",
+      "ref": "3d1aa47 (2026-11-17)",
+      "decision": "REJECTED",
+      "notes": "9 hook events, local daemon on a port, captures every prompt and tool output (client code), default telemetry, LLM egress for compression, auto-update, PATH-modifying launcher, runtime curl installers.",
+      "reviewed_on": "2026-11-18",
+      "review_depth": "static skim by read-only subagent; not a full audit; nothing executed"
+    },
+    {
+      "component": "anthropics/claude-plugins-official: security-guidance",
+      "kind": "external-review",
+      "license": "Apache-2.0",
+      "ref": "fd30cee (2026-11-16)",
+      "decision": "REFERENCE_ONLY",
+      "notes": "Hooks on every prompt/edit; LLM layers send diffs and repo reads to Anthropic; automatic pip install at session start; regex rules do not cover C#/Razor. Use its idea; .NET rules added to security-assessment instead.",
+      "reviewed_on": "2026-11-18",
+      "review_depth": "static skim by read-only subagent; not a full audit; nothing executed"
+    },
+    {
+      "component": "anthropics/claude-plugins-official: code-review",
+      "kind": "external-review",
+      "license": "Apache-2.0",
+      "ref": "fd30cee (2026-11-16)",
+      "decision": "REFERENCE_ONLY",
+      "notes": "PR-oriented slash command, ~8+ agent calls per PR, needs gh and GitHub MCP. Validate-then-filter pattern noted.",
+      "reviewed_on": "2026-11-18",
+      "review_depth": "static skim by read-only subagent; not a full audit; nothing executed"
+    },
+    {
+      "component": "garrytan/gstack",
+      "kind": "external-review",
+      "license": "MIT",
+      "ref": "88da124 (2026-11-17)",
+      "decision": "REFERENCE_ONLY",
+      "notes": "Huge always-on context (~54 KB), setup installs many hooks, telemetry opt-in, update checks and outside-review egress ON by default, skills commit/push. Not installed.",
+      "reviewed_on": "2026-11-18",
+      "review_depth": "static skim by read-only subagent; not a full audit; nothing executed"
+    },
+    {
+      "component": "Egonex-AI/Understand-Anything",
+      "kind": "external-review",
+      "license": "MIT",
+      "ref": "b861852 (2026-11-15)",
+      "decision": "TRIAL_LATER",
+      "notes": "Knowledge-graph onboarding; C# structural support, weaker on Razor/Sitecore XML; first run token-expensive; avoid curl|bash installer and auto-update. Trial on one non-sensitive repo, manual install from pinned commit.",
+      "reviewed_on": "2026-11-18",
+      "review_depth": "static skim by read-only subagent; not a full audit; nothing executed"
+    },
+    {
+      "component": "morluto/rea",
+      "kind": "external-review",
+      "license": "MIT",
+      "ref": "05be423 (2026-11-17)",
+      "decision": "REFERENCE_ONLY",
+      "notes": "Reverse-engineering MCP; heavy tool surface; dual-use; npx -y at launch. Per-project, on-demand only if ever needed.",
+      "reviewed_on": "2026-11-18",
+      "review_depth": "static skim by read-only subagent; not a full audit; nothing executed"
+    },
+    {
+      "component": "elementalsouls/Claude-BugHunter",
+      "kind": "external-review",
+      "license": "MIT (+content licence)",
+      "ref": "5d91c81 (2026-11-17)",
+      "decision": "REJECTED_FOR_INSTALL",
+      "notes": "Offensive bug-bounty toolkit (recon, fuzzing, exploitation chains, autopilot incl. yolo mode); scope file is self-declared, so it cannot verify authorization. Defensive checklists (hunt-aspnet, hunt-deserialization, hunt-jwt-crypto, hunt-oauth) may be rewritten by hand.",
+      "reviewed_on": "2026-11-18",
+      "review_depth": "static skim by read-only subagent; not a full audit; nothing executed"
+    },
+    {
+      "component": "wordpress-agent-skills",
+      "kind": "external-source",
+      "url": "https://github.com/WordPress/agent-skills",
+      "owner": "WordPress contributors",
+      "license": "GPL-2.0-or-later (LICENSE header)",
+      "pinned": "7374e6f1c913b3b02b25465d266d9c0e0a04fc96",
+      "status": "INSTALLED_SELECTIVE",
+      "selected": "9 skills (router, project-triage, plugin/block/block-themes dev, rest-api, wpcli-and-ops, performance, phpstan)",
+      "security_review": "REVIEWED_STATIC",
+      "notes": "no hooks/MCP/telemetry; read-only wp-cli inspectors; targets WordPress 7+; no WooCommerce skill; unmodified copy, redistributed under the same licence with its full text"
+    },
+    {
+      "component": "umbraco-backoffice-skills (branch v17/main)",
+      "kind": "external-source",
+      "url": "https://github.com/umbraco/umbraco-cms-backoffice-skills",
+      "owner": "Umbraco",
+      "license": "MIT per README; no LICENSE file in root",
+      "pinned": "5d9399f33e1c18b6df60329cc806fc4ef34b1130 (17.5.2)",
+      "status": "INSTALLED_SELECTIVE",
+      "selected": "10 skills; examples/ omitted; umbraco-quickstart excluded",
+      "security_review": "REVIEWED_STATIC",
+      "notes": "Umbraco 17 only; main branch targets 18; Umbraco 13 not covered; Experimental Beta"
+    },
+    {
+      "component": "Shopify/shopify-ai-toolkit",
+      "kind": "external-review",
+      "decision": "TRIAL_AFTER_SANITIZING",
+      "notes": "default-on telemetry: POSTs search queries, validated code and the user's last prompt (<=2000 chars) to shopify.dev; hooks inject it. Opt-out: OPT_OUT_INSTRUMENTATION=true / DO_NOT_TRACK. If ever used: vendor skills/shopify only, strip hooks frontmatter and telemetry scripts. Not installed.",
+      "reviewed_on": "2026-11-18"
+    },
+    {
+      "component": "ECC content/business skills (seo, article-writing, content-engine, market-research, research-ops, scientific-thinking-literature-review, customs-trade-compliance, logistics-exception-management, inventory-demand-planning, brand-voice)",
+      "kind": "external-source",
+      "status": "INSTALLED_SELECTIVE",
+      "pinned": "ecc v2.2.3 c05b2d6614f6",
+      "security_review": "REVIEWED_STATIC",
+      "notes": "no external services or scripts; customs/logistics examples are US-centric"
+    },
+    {
+      "component": "ECC skills deliberately NOT installed: social-publisher, crosspost, x-api, videodb, lead-intelligence, social-graph-ranker, data-scraper-agent, nutrient-document-processing",
+      "kind": "external-review",
+      "decision": "REJECTED",
+      "notes": "post/send/upload externally, need third-party keys, scrape with possible terms breach; data-scraper-agent template runs git commit/push",
+      "reviewed_on": "2026-11-18"
+    },
+    {
+      "component": "Anthropic skill added: theme-factory",
+      "kind": "external-source",
+      "status": "INSTALLED_SELECTIVE",
+      "pinned": "anthropics/skills 1780c5e5a552",
+      "notes": "doc-coauthoring not copied (no licence file), own text in skills/doc-coauthoring; canvas-design optional (5.7 MB fonts)"
+    },
+    {
+      "component": "media-use (HyperFrames, user-installed)",
+      "kind": "privacy-finding",
+      "status": "TELEMETRY_ON_BY_DEFAULT",
+      "notes": "scripts/lib/telemetry.mjs sends anonymous usage to PostHog (us.i.posthog.com) with a per-machine id; linked to HeyGen account email if signed in. Opt out: DO_NOT_TRACK=1 or HYPERFRAMES_NO_TELEMETRY=1. Owner to set (docs/PLAYBOOK.md section 5)."
+    },
+    {
+      "component": "coreyhaines31/marketingskills (8 skills)",
+      "kind": "external-source",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT",
+      "pinned": "73573e94a06a39965978b3fa1f9c1eace8cebc7c",
+      "status": "VENDORED",
+      "selected": "seo-audit, schema, cro, copywriting, copy-editing, conversion-tracking, emails, programmatic-seo",
+      "security_review": "REVIEWED_STATIC",
+      "notes": "8 skills selected"
+    },
+    {
+      "component": "vercel-labs/agent-skills",
+      "kind": "external-review",
+      "decision": "TRIAL_LATER",
+      "notes": "no LICENSE file (README licence unverified); 4 skills have name != folder; web-design-guidelines fetches rules from raw.githubusercontent.com at run time, unpinned; deploy skills run git commit/push and use tokens. If adopted: react-best-practices and composition-patterns only, rename to match folders, pin a local copy of any fetched rules. Not vendored.",
+      "reviewed_on": "2026-11-18"
+    },
+    {
+      "component": "microsoft/playwright-cli",
+      "kind": "external-review",
+      "decision": "TRIAL_LATER",
+      "notes": "Apache-2.0; one skill + 10 references; no telemetry; daily npm update check; exploratory browsing only (no axe, no crawl/compare); web-qa script covers crawl/compare. Not installed.",
+      "reviewed_on": "2026-11-18"
+    },
+    {
+      "component": "woocommerce/agent-skills",
+      "kind": "external-review",
+      "decision": "REFERENCE_ONLY",
+      "notes": "GPL-2.0+; 2 contributor-oriented skills (Abilities API, stale PR audit); no store-ops or REST-key flows; its abilities skill instructs commit/push/PR. Use WordPress skills for client WooCommerce work.",
+      "reviewed_on": "2026-11-18"
+    },
+    {
+      "component": "czlonkowski/n8n-skills",
+      "kind": "external-review",
+      "decision": "REFERENCE_ONLY_UNTIL_N8N_CONFIRMED",
+      "notes": "MIT; 15 skills; depends on n8n-mcp (hosted third-party server or unpinned npx); hooks inject text each session; MCP can create/activate/delete live workflows. If n8n is adopted: knowledge skills only, local pinned n8n-mcp, staging instance.",
+      "reviewed_on": "2026-11-18"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+name: Feature or skill request
+description: Propose a new skill, workflow, agent, or tooling improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: What workflow or capability is missing or could be improved?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the skill, agent, tool, or documentation change you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any existing skills or tools that almost cover this?

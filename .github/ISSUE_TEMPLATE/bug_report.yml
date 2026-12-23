@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a bug in a tool, router, sync script, or skill.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Exact command(s) or steps (use synthetic data only — never paste secrets or client data).
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output / Error
+      render: shell
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "e.g. Windows 11 / Ubuntu 24.04, Python 3.12, Claude Code / Antigravity"
+    validations:
+      required: true

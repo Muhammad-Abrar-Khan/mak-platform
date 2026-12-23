@@ -1,0 +1,57 @@
+{
+  "id": "anthropic-skills",
+  "repository": "https://github.com/anthropics/skills",
+  "owner": "Anthropic",
+  "license": "Apache-2.0 (per-skill LICENSE.txt)",
+  "tag": null,
+  "commit": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064",
+  "commit_date": "2026-11-14T07:16:42-08:00",
+  "vendored_on": "2026-11-18",
+  "selected_skills": [
+    "webapp-testing",
+    "frontend-design",
+    "theme-factory"
+  ],
+  "selected_agents": [],
+  "not_adopted": {
+    "canvas-design": "optional: 5.7 MB of bundled fonts, poster-art style; add on demand",
+    "algorithmic-art, slack-gif-creator, discernment-nudge": "optional/low value",
+    "brand-guidelines, internal-comms, academy-guide, web-artifacts-builder": "Anthropic-specific or installs global npm tools",
+    "mcp-builder": "scripts call external APIs; no current need",
+    "skill-creator/claude-api/docx/pdf/pptx/xlsx": "already provided by Claude built-ins; duplicates",
+    "doc-coauthoring": "no licence file in its folder; replaced by our own text in skills/doc-coauthoring"
+  },
+  "security_review": {
+    "status": "REVIEWED_STATIC",
+    "notes": "Static review 2026-11-16/18: theme-factory is markdown plus a showcase PDF. webapp-testing/scripts/with_server.py starts the server commands the user passes (subprocess); examples are Playwright scripts. frontend-design is instructions only.",
+    "executed_third_party_code": false
+  },
+  "destinations": {
+    "claude": "~/.claude/skills, ~/.claude/agents",
+    "antigravity": "~/.gemini/config/skills, plugin ai-engineering-platform/agents"
+  },
+  "update_policy": "Manual. Pin by commit; diff and re-review before updating.",
+  "files_sha256": {
+    "skills\\webapp-testing\\LICENSE.txt": "52b223c318576d65c32f70cb745f31352730e9f4c2c2c2570a66ce700f4f5a64",
+    "skills\\webapp-testing\\SKILL.md": "8bc27790f6e6dfc2bfa6692326d4518baacf6a31dcc646d963c729adad2f7e34",
+    "skills\\webapp-testing\\examples\\console_logging.py": "f06fbca7cdfa44ecf5bae40813b30fc758ec3280af1aab5586aa2dd384db7ad6",
+    "skills\\webapp-testing\\examples\\element_discovery.py": "7e99c7caf1593a75a8b2e36847128c41962fefc604f7947426581c2b9fc2361b",
+    "skills\\webapp-testing\\examples\\static_html_automation.py": "6633d0b7c3b3bef31e6baa9cef6fac57490767ee481702fe11c281d8d013b769",
+    "skills\\webapp-testing\\scripts\\with_server.py": "529b5f10f6ecf2e6234747be6d6601be7ef9011ee29a3eee0879e7823f608238",
+    "skills\\frontend-design\\LICENSE.txt": "eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549",
+    "skills\\frontend-design\\SKILL.md": "b8009ae690dfa69edc7f08bb8715f32db8817112cfa4388741dbaf876c237df8",
+    "skills\\theme-factory\\LICENSE.txt": "52b223c318576d65c32f70cb745f31352730e9f4c2c2c2570a66ce700f4f5a64",
+    "skills\\theme-factory\\SKILL.md": "7c765e6626bf61eca30224ceeb0da51ac003c7c2f1c1743ace9b3baa305ea632",
+    "skills\\theme-factory\\theme-showcase.pdf": "3e126eca9fe99088051f7cb984c97cedb31c7d9e09ce0ba5d61bd01e70a0d253",
+    "skills\\theme-factory\\themes\\arctic-frost.md": "4ca393c5a61d4400f4e3f2ab79bb52a547568b04b60ac1227e254947b4842b41",
+    "skills\\theme-factory\\themes\\botanical-garden.md": "b5bc2b394e6e9543267ba34445b6202157acbd3a68adaea94891695d52f44950",
+    "skills\\theme-factory\\themes\\desert-rose.md": "6f0a7b6e4c792c98a6b2fa3d16683e5147d81c44b426bd93f059358ca94725fd",
+    "skills\\theme-factory\\themes\\forest-canopy.md": "b05f11b64e22b6291b8b5841db1d06a68a6b3910865f1aadd5f72f6a9de1f841",
+    "skills\\theme-factory\\themes\\golden-hour.md": "182c7db9217ae7f8e4cd2608c80a41a10538f1d904b4e78c45238efff59ae32a",
+    "skills\\theme-factory\\themes\\midnight-galaxy.md": "8c133bbb26924bd47d432f7300176610bc3337737483ee5b6d70b10c5482a1ef",
+    "skills\\theme-factory\\themes\\modern-minimalist.md": "839f95ff8dfc5699e93ba463839aa24ef057dc49a94b8ef369adec05bf4021fc",
+    "skills\\theme-factory\\themes\\ocean-depths.md": "062fcb48d08ab8a2fb8c75e8e49d69eb1b7869d80de6d2b6aaa1089b33f28934",
+    "skills\\theme-factory\\themes\\sunset-boulevard.md": "5c5d442403b0736615824fa8375b745f906265262dc0e80c4167a9528fc0ddbc",
+    "skills\\theme-factory\\themes\\tech-innovation.md": "953b7bde08a782266b511a70bf55d4365897bc30835e4c214a46bb6734b4b8dd"
+  }
+}

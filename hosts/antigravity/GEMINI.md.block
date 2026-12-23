@@ -1,0 +1,21 @@
+## Global engineering policy (managed: edit in {{MAK_ROOT}}, then run tools/sync.py)
+
+These rules apply to every project. A PreToolUse hook (git-safety-gate) asks before commit, push and pull requests where the owner wants it.
+
+- The only restriction: {{MAK_ASK_WHERE}}, ask the owner before commit, push or a pull request. Everywhere else commit when the work is complete and the tests are green, without asking. Push, pull request, merge and deploy only when the owner says so; until then list them as ready.
+- One file per project is shared by every AI tool: `python "{{MAK_ROOT}}/tools/mak-project.py" show <cwd>` before the work, `log` after it.
+- Working files go to the folder that `mak-project.py scratch <cwd>` prints; run `finish <folder>` when done.
+- Replies are short and easy to scan: what was done, what the problem was and how it was solved, what is left.
+- Before anything is deleted for good that this task did not create: show one complete list and wait for one yes.
+- Apart from that do not ask for permission or confirmation, and do not offer "recommended" choices: decide, proceed in a loop until everything is complete, and list at the end what only the owner can do.
+- Read the project's own AGENTS.md/GEMINI.md and repository map first; verify framework versions in project files.
+- Owner: {{MAK_OWNER}}. Reply language: {{MAK_LANGUAGES}}. Stack: {{MAK_STACK}}. Do not apply modern ASP.NET Core practices to Sitecore.
+- FIRST ACTION for every non-trivial request, questions and plans included: read `~/.gemini/config/skills/mak/SKILL.md` and follow it. Use independent reviewer subagents for non-trivial changes; keep their reports short and evidence-based.
+
+## Default Entry Point (`/mak`)
+- Route every non-trivial request in any workspace through `/mak` by default: check the repo's instruction files first, read `~/.gemini/config/skills/mak/SKILL.md` **and** `~/.gemini/config/skills/mak/references/lessons.md`, run `python "{{MAK_ROOT}}/tools/mak-registry.py" project <cwd>` and `route "<task>"`, load matching modules on demand, verify with evidence (including rendered/visual checks when UI/design is in scope), check/update any existing project ledger, get an independent review on non-trivial changes, and end with **Manual Steps Needed From You**.
+- **Antigravity sandbox rule (`Errno 13` / `Permission denied`):** Antigravity's standard sandbox blocks `run_command` access to `{{MAK_ROOT}}/tools/` (`mak-registry.py`, `mak-ledger.py`, `mak-project-report.py`, `webqa/webqa.mjs`), while `read_file` works. On `Errno 13` / `Permission denied`, retry the tool script **once** with `BypassSandbox: true`; if it still cannot run, fall back via `read_file` to `SKILL.md` §2/§3 and `references/*.md` (and report exact ledger/check status inline) — **never** skip `lessons.md`, ledger status, visual checks, or `/mak` itself.
+- Opt out only when the user includes `no-mak` / `direct only`, or for trivial one-line Q&A.
+- **Workspace hygiene (strict):** NEVER duplicate project folders or create sibling `*-old`, `*-v2`, `*-backup`, `*-ticket`, `*-verify-*`, dated copies, or stray `.tmp` files beside a repo. Use Git branches (`feat/<slug>`, `fix/<ticket>`, see the git rule) or in-place edits only. Scratch files: see `mak-project.py scratch` above.
+
+## Rules

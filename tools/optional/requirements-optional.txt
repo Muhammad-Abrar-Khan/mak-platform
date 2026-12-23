@@ -1,0 +1,14 @@
+# Optional free dependencies for tools/optional/
+# DO NOT install into global Python or automatically inside an agent session.
+# Install manually into an isolated venv ONLY if you want image/crawl CLI automation:
+#   python -m venv ~/.ai-platform\venvs\mak-optional
+#   ~/.ai-platform\venvs\mak-optional\Scripts\pip.exe install -r tools/optional/requirements-optional.txt
+#   ~/.ai-platform\venvs\mak-optional\Scripts\python.exe -m playwright install chromium
+# (After installing, pin exact versions + hashes via `pip freeze` or `pip-compile --generate-hashes`.)
+#
+# Note: tools/optional/mak-secret-scan.py is stdlib-only and needs none of these.
+
+Pillow>=10.4,<13
+opencv-python-headless>=4.10,<5  # optional: mak-image-audit.py falls back to numpy
+numpy>=1.26,<3
+playwright>=1.49,<2

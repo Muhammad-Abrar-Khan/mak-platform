@@ -1,0 +1,61 @@
+{
+  "id": "umbraco-backoffice-skills-v17",
+  "repository": "https://github.com/umbraco/umbraco-cms-backoffice-skills (branch v17/main)",
+  "owner": "Umbraco (Phil Whittaker)",
+  "license": "MIT per README; no LICENSE file in repo root",
+  "tag": "v17/main 17.5.2",
+  "commit": "5d9399f33e1c18b6df60329cc806fc4ef34b1130",
+  "commit_date": "2026-07-05T22:08:27+01:00",
+  "vendored_on": "2026-11-18",
+  "selected_skills": [
+    "umbraco-version-guard",
+    "umbraco-backoffice",
+    "umbraco-extension-template",
+    "umbraco-extension-registry",
+    "umbraco-entry-point",
+    "umbraco-dashboard",
+    "umbraco-property-editor-ui",
+    "umbraco-property-editor-schema",
+    "umbraco-context-api",
+    "umbraco-review-checks"
+  ],
+  "selected_agents": [],
+  "not_adopted": {
+    "umbraco-backoffice/examples (2.3 MB of sample projects)": "omitted from the vendored copy; remain in the pinned clone",
+    "main branch": "targets Umbraco 18; do not use on the Umbraco 17 sites",
+    "umbraco-quickstart": "runs npm/dotnet and creates an admin with a default test password",
+    "testing skills, remaining extension-type skills": "add on demand",
+    "Umbraco 13": "NOT covered (AngularJS backoffice)"
+  },
+  "security_review": {
+    "status": "REVIEWED_STATIC",
+    "notes": "Static review 2026-11-18: no hooks, MCP or telemetry; non-standard frontmatter keys (version, allowed-tools, argument-hint) are harmless. Only for Umbraco 17 backoffice extension work. Labelled Experimental Beta by the authors.",
+    "executed_third_party_code": false
+  },
+  "destinations": {
+    "claude": "~/.claude/skills, ~/.claude/agents",
+    "antigravity": "~/.gemini/config/skills, plugin ai-engineering-platform/agents"
+  },
+  "update_policy": "Manual. Stay on branch v17/main; pin by commit.",
+  "files_sha256": {
+    "skills\\umbraco-version-guard\\SKILL.md": "379b037ba3fd6f2901d3a819111e18a04ce1cb46005b433ac898e491250e086a",
+    "skills\\umbraco-backoffice\\EXTENSION-MAP.md": "5e1d945255c8887d297c1e53129d8106b6c50cb8bbef09149d1c6979ed43dd08",
+    "skills\\umbraco-backoffice\\POST-BUILD-VALIDATION.md": "5d74ce5d41b747093b867d7a464a2df384ab0e6781a1b9a3e09235ed99b6fcf5",
+    "skills\\umbraco-backoffice\\PRE-BUILD-PLANNING.md": "1797a8cb1492b42fd0758ca4bf868a9fe43b0f0d3a052d4b28042df877d49563",
+    "skills\\umbraco-backoffice\\SKILL.md": "b6569be09dc48c45b5424cc5bb8721f9e16027ad71a46bad63ed5e76fe671162",
+    "skills\\umbraco-backoffice\\SUB-SKILLS-REFERENCE.md": "0ac075678a8be07ff678eac3ed4f9618ddb76d21af79db4896cc50e89ce73eeb",
+    "skills\\umbraco-extension-template\\SKILL.md": "b7761d298a2330c92e4704022421cdeed79c2c3b2b86ed153ea793a0a42212a6",
+    "skills\\umbraco-extension-registry\\SKILL.md": "9f5079cdcbb1b8abe4f536ef359460bc663813fe2c2342888c2b8f35b3c7b6d0",
+    "skills\\umbraco-entry-point\\SKILL.md": "bf4ea3acb5dae451fdbebd50cf1f620e9df7bdeeb8151cf4632ad7a06c906088",
+    "skills\\umbraco-dashboard\\SKILL.md": "d6755db1aaaf73a1bdfbf6623786363485429e11ca37dbabee0f1249ad92b9fe",
+    "skills\\umbraco-property-editor-ui\\SKILL.md": "6db778f22ff20b972f6ee1f93e82de1ae717af6b10c2298353562926838012cf",
+    "skills\\umbraco-property-editor-ui\\TROUBLESHOOTING.md": "2c6020c487474b4cbaebe75b905197a26a87cd4ff3ce921f9d1d5873237b9e55",
+    "skills\\umbraco-property-editor-ui\\UUI-GOTCHAS.md": "46496f7c84d4d806477622824bed9e492a4fd475d74261b14ec0172231e78e4a",
+    "skills\\umbraco-property-editor-schema\\SKILL.md": "2011ab95f023d5817a3ed5366810ed484ac0856dafa78fbf353b60b88dcb5171",
+    "skills\\umbraco-context-api\\SKILL.md": "1ecfa5749d025dcab6d3e6aed79ba4e4181126e7716ba22e1e598fd8e0ffb039",
+    "skills\\umbraco-review-checks\\architecture-checks.md": "eec2554883264e943c9afcec3530e96b38edecfafcbbcc477f39acc258b6c7cb",
+    "skills\\umbraco-review-checks\\code-quality-checks.md": "7a1f53972e86170c34587ed6c2e6fdd4820418eb8894ffd1e4b75fbec2158383",
+    "skills\\umbraco-review-checks\\SKILL.md": "5fbd5d8e2c4966712abb75698b0ce80a043649338b0330b99a2803bb8179ef30",
+    "skills\\umbraco-review-checks\\ui-pattern-checks.md": "1641a5e8a1f9e45ea13189d98c1a410bca7bba9bdfac7b295201c28718e63c7f"
+  }
+}

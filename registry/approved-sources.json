@@ -1,0 +1,27 @@
+{
+  "updated": "2026-11-18",
+  "approved": [
+    {
+      "id": "ecc",
+      "url": "https://github.com/affaan-m/ECC",
+      "license": "MIT",
+      "pinned": "v2.2.3 c05b2d6614f62f6db0047669aa4eefb223d478f9",
+      "scope": "26 skills, 4 agents"
+    },
+    {
+      "id": "anthropic-skills",
+      "url": "https://github.com/anthropics/skills",
+      "license": "Apache-2.0",
+      "pinned": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064",
+      "scope": "webapp-testing, frontend-design"
+    },
+    {
+      "id": "security-gate-skill",
+      "url": "https://github.com/mtalhaamin/Security-Gate-Skill",
+      "license": "MIT",
+      "pinned": "db76c721a0f301863b8394548cfb6824e87bbc90",
+      "scope": "security-gate"
+    }
+  ],
+  "policy": "everything else requires the adoption checklist (docs/security-model.md) and a recorded review"
+}

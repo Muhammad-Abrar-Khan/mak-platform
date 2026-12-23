@@ -1,0 +1,4388 @@
+{
+ "generated": "2026-12-23 17:04",
+ "method": "coverage computed from platform sources; taxonomy curated and unverified against external standards",
+ "totals": {
+  "COVERED": 56,
+  "PARTIAL": 65,
+  "GAP": 43,
+  "specializations": 164,
+  "weighted_coverage_pct": 54
+ },
+ "platform_components": {
+  "user_installed_host_skills": [],
+  "skills_and_workflows": 82,
+  "agents": 17,
+  "rubric_files": 50,
+  "rules": 7
+ },
+ "domains": [
+  {
+   "id": "01",
+   "name": "Business & Strategy",
+   "owner_priority": "P1",
+   "weighted_coverage": 83,
+   "counts": {
+    "COVERED": 4,
+    "PARTIAL": 2,
+    "GAP": 0
+   },
+   "fill_plan": "write business-analysis/product skills or adopt ECC product-lens/product-capability after review",
+   "specializations": [
+    {
+     "name": "Business Analysis",
+     "concepts": "requirements elicitation; stakeholder analysis; process mapping; user stories; acceptance criteria",
+     "tools": "Miro, Jira, Confluence",
+     "ai_automation": "AI drafts BRD/user stories from meeting notes; traceability checks",
+     "quality_standard": "traceable, testable requirements",
+     "practical_task": "write BRD and user stories for a feature",
+     "evaluation": "requirement coverage; change-request rate",
+     "dedicated": [],
+     "related": [
+      "feature-delivery",
+      "doc-coauthoring",
+      "planner"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "feature-delivery",
+      "doc-coauthoring",
+      "planner"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Product Management & Strategy",
+     "concepts": "discovery; prioritisation; roadmap; PRD; go/no-go",
+     "tools": "Productboard, Notion",
+     "ai_automation": "AI-assisted discovery synthesis and PRD drafting",
+     "quality_standard": "evidence-based decisions",
+     "practical_task": "PRD plus prioritised roadmap",
+     "evaluation": "adoption; retention; delivered value",
+     "dedicated": [],
+     "related": [
+      "market-research",
+      "architecture-decision-records"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "market-research",
+      "architecture-decision-records"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Market & Competitive Research",
+     "concepts": "market sizing; competitor tiers; positioning; source attribution",
+     "tools": "web search, Similarweb, Ahrefs",
+     "ai_automation": "agent-led research with cited sources",
+     "quality_standard": "every claim sourced and dated",
+     "practical_task": "competitor comparison report",
+     "evaluation": "decision usefulness; citation accuracy",
+     "dedicated": [
+      "market-research",
+      "research-ops"
+     ],
+     "related": [
+      "deep-research"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "market-research",
+      "research-ops"
+     ],
+     "found_related": [
+      "deep-research"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Import/Export, Customs & Logistics",
+     "concepts": "HS classification; Incoterms; FTAs; freight exceptions; claims",
+     "tools": "customs portals, freight forwarders",
+     "ai_automation": "AI-assisted document prep and exception triage (human verifies)",
+     "quality_standard": "advisory only; verify per jurisdiction",
+     "practical_task": "export document checklist and landed-cost review",
+     "evaluation": "clearance time; claim recovery; duty accuracy",
+     "dedicated": [
+      "customs-trade-compliance",
+      "logistics-exception-management"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "customs-trade-compliance",
+      "logistics-exception-management"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Inventory & Demand Planning",
+     "concepts": "forecasting; ABC/XYZ; safety stock; reorder points",
+     "tools": "spreadsheets, ERP",
+     "ai_automation": "AI forecasting with human override",
+     "quality_standard": "forecast error tracking",
+     "practical_task": "reorder-point plan for key SKUs",
+     "evaluation": "stockouts; forecast MAPE",
+     "dedicated": [
+      "inventory-demand-planning"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "inventory-demand-planning"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Proposals & Business Documents",
+     "concepts": "structure; storytelling; reader testing; theming",
+     "tools": "Docs, Word, slides",
+     "ai_automation": "co-authoring workflow with reader test",
+     "quality_standard": "clear structure; accurate figures",
+     "practical_task": "client proposal and deck",
+     "evaluation": "acceptance rate; revision count",
+     "dedicated": [
+      "doc-coauthoring",
+      "theme-factory"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "doc-coauthoring",
+      "theme-factory"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "name": "Marketing & Growth",
+   "owner_priority": "P0",
+   "weighted_coverage": 61,
+   "counts": {
+    "COVERED": 8,
+    "PARTIAL": 7,
+    "GAP": 4
+   },
+   "fill_plan": "vendor more reviewed marketingskills (ai-seo, analytics, content-strategy, ads); local/AEO/GEO knowledge skill",
+   "specializations": [
+    {
+     "name": "Traditional SEO",
+     "concepts": "keywords; on-page; off-page; SERP features; search intent",
+     "tools": "Search Console, Ahrefs, Screaming Frog",
+     "ai_automation": "AI-assisted audits and keyword clustering",
+     "quality_standard": "search engine guidelines",
+     "practical_task": "on-page SEO audit with fix list",
+     "evaluation": "rankings; organic clicks",
+     "dedicated": [
+      "seo",
+      "seo-audit"
+     ],
+     "related": [],
+     "rubrics": [
+      "seo"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "seo",
+      "seo-audit"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "seo"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Technical SEO",
+     "concepts": "crawling; indexing; sitemaps; canonicalisation; robots; Core Web Vitals",
+     "tools": "Screaming Frog, Search Console, Lighthouse",
+     "ai_automation": "automated crawl and diff (web-qa)",
+     "quality_standard": "indexable, fast, consistent signals",
+     "practical_task": "technical SEO audit",
+     "evaluation": "indexation; CWV; crawl errors",
+     "dedicated": [
+      "seo",
+      "seo-audit",
+      "web-qa"
+     ],
+     "related": [
+      "deployment-environments-and-edge"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "seo",
+      "seo-audit",
+      "web-qa"
+     ],
+     "found_related": [
+      "deployment-environments-and-edge"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Local SEO",
+     "concepts": "Google Business Profile; citations; NAP consistency; reviews",
+     "tools": "GBP, BrightLocal",
+     "ai_automation": "AI review replies and citation audits",
+     "quality_standard": "NAP consistency",
+     "practical_task": "local listing audit",
+     "evaluation": "map pack rank; calls",
+     "dedicated": [],
+     "related": [
+      "seo"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "seo"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "E-commerce SEO",
+     "concepts": "product schema; category pages; product feeds; faceted navigation",
+     "tools": "Merchant Center, schema validators",
+     "ai_automation": "programmatic product copy",
+     "quality_standard": "valid structured data",
+     "practical_task": "product/category optimisation",
+     "evaluation": "product impressions; revenue",
+     "dedicated": [],
+     "related": [
+      "seo",
+      "schema"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "seo",
+      "schema"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "International SEO",
+     "concepts": "hreflang; multilingual; geo-targeting; RTL",
+     "tools": "Search Console, hreflang checkers",
+     "ai_automation": "automated hreflang validation (web-qa compare)",
+     "quality_standard": "correct hreflang/canonical per host",
+     "practical_task": "hreflang and locale audit",
+     "evaluation": "wrong-locale impressions",
+     "dedicated": [],
+     "related": [
+      "web-qa",
+      "deployment-environments-and-edge",
+      "seo"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "web-qa",
+      "deployment-environments-and-edge",
+      "seo"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Semantic SEO",
+     "concepts": "entities; topical authority; knowledge graph; intent mapping",
+     "tools": "Kalicube, NLP APIs",
+     "ai_automation": "AI topic maps and entity extraction",
+     "quality_standard": "topical completeness",
+     "practical_task": "topic cluster plan",
+     "evaluation": "topic share of voice",
+     "dedicated": [],
+     "related": [
+      "seo",
+      "content-engine"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "seo",
+      "content-engine"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Programmatic SEO",
+     "concepts": "template pages; data-driven landing pages; structured data; quality control",
+     "tools": "CMS templates, scripts",
+     "ai_automation": "AI-generated page data with QA",
+     "quality_standard": "no thin or duplicate pages",
+     "practical_task": "template-driven landing set",
+     "evaluation": "indexed pages; traffic per template",
+     "dedicated": [
+      "programmatic-seo"
+     ],
+     "related": [
+      "schema"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "programmatic-seo"
+     ],
+     "found_related": [
+      "schema"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Structured Data / Schema",
+     "concepts": "JSON-LD; schema.org types; rich results",
+     "tools": "Rich Results Test",
+     "ai_automation": "AI schema generation with validation",
+     "quality_standard": "valid, accurate markup",
+     "practical_task": "schema for key page types",
+     "evaluation": "rich result eligibility",
+     "dedicated": [
+      "schema"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "schema"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "AEO / GEO / LLMO (AI search)",
+     "concepts": "answer engines; generative engine optimisation; citations in AI answers; entity clarity",
+     "tools": "AI search trackers",
+     "ai_automation": "AI visibility audits (definitions not standardised)",
+     "quality_standard": "accurate entity and facts; not a replacement for SEO",
+     "practical_task": "AI-search visibility review",
+     "evaluation": "citation/mention rate",
+     "dedicated": [],
+     "related": [
+      "seo",
+      "content-engine"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "seo",
+      "content-engine"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Social SEO",
+     "concepts": "platform search discoverability; captions; hashtags",
+     "tools": "TikTok/YouTube/Pinterest search",
+     "ai_automation": "AI caption and keyword suggestions",
+     "quality_standard": "platform policies",
+     "practical_task": "social search optimisation plan",
+     "evaluation": "search-driven views",
+     "dedicated": [],
+     "related": [
+      "content-engine"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "content-engine"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "App Store Optimization",
+     "concepts": "ASO keywords; screenshots; ratings",
+     "tools": "AppTweak",
+     "ai_automation": "AI listing tests",
+     "quality_standard": "store guidelines",
+     "practical_task": "store listing audit",
+     "evaluation": "installs; conversion",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "PPC / Paid Search",
+     "concepts": "keyword bidding; ad copy; quality score; negative keywords",
+     "tools": "Google Ads",
+     "ai_automation": "AI ad copy and bid suggestions (human approves spend)",
+     "quality_standard": "ad policies; budget caps",
+     "practical_task": "search campaign structure",
+     "evaluation": "CPA; ROAS",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Paid Social",
+     "concepts": "audiences; creative testing; pixels; attribution",
+     "tools": "Meta, LinkedIn, TikTok Ads",
+     "ai_automation": "AI creative variants",
+     "quality_standard": "ad policies",
+     "practical_task": "paid social test plan",
+     "evaluation": "CPL; ROAS",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Conversion Rate Optimization",
+     "concepts": "funnels; A/B testing; page CRO; forms; trust signals",
+     "tools": "Hotjar, GA4, VWO",
+     "ai_automation": "AI hypothesis generation",
+     "quality_standard": "statistically valid tests",
+     "practical_task": "landing page CRO review",
+     "evaluation": "conversion rate; test velocity",
+     "dedicated": [
+      "cro"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "cro"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Growth Marketing",
+     "concepts": "acquisition; activation; retention; referral; experiments",
+     "tools": "GA4, Mixpanel",
+     "ai_automation": "AI experiment ideation",
+     "quality_standard": "measured experiments",
+     "practical_task": "growth experiment backlog",
+     "evaluation": "funnel metrics",
+     "dedicated": [],
+     "related": [
+      "market-research",
+      "content-engine"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "market-research",
+      "content-engine"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Email Marketing",
+     "concepts": "segmentation; automation flows; deliverability; copy",
+     "tools": "Mailchimp, Klaviyo",
+     "ai_automation": "AI sequences (sending needs owner approval)",
+     "quality_standard": "consent; deliverability",
+     "practical_task": "welcome/nurture sequence",
+     "evaluation": "open/click/conversion",
+     "dedicated": [
+      "emails"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "emails"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Marketing Analytics & Tracking",
+     "concepts": "GA4; GTM; attribution; funnels; dashboards; consent",
+     "tools": "GA4, GTM, Looker Studio",
+     "ai_automation": "AI tracking-plan checks",
+     "quality_standard": "consent-aware, accurate tracking",
+     "practical_task": "GTM/GA4 tracking plan",
+     "evaluation": "data accuracy; attribution",
+     "dedicated": [
+      "conversion-tracking"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "conversion-tracking"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Affiliate & Influencer Marketing",
+     "concepts": "partnerships; referral tracking; creator briefs",
+     "tools": "affiliate networks",
+     "ai_automation": "AI outreach drafts (owner sends)",
+     "quality_standard": "disclosure rules",
+     "practical_task": "creator brief",
+     "evaluation": "ROI per partner",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Social Media Content & Calendar",
+     "concepts": "platform-native formats; repurposing; scheduling",
+     "tools": "Buffer, native schedulers",
+     "ai_automation": "AI drafts per platform; owner posts",
+     "quality_standard": "platform policies",
+     "practical_task": "30-day content calendar",
+     "evaluation": "reach; engagement",
+     "dedicated": [
+      "content-engine"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "content-engine"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "name": "Content & Communication",
+   "owner_priority": "P0",
+   "weighted_coverage": 77,
+   "counts": {
+    "COVERED": 6,
+    "PARTIAL": 5,
+    "GAP": 0
+   },
+   "fill_plan": "technical/UX writing and editorial-QA knowledge skills; marketingskills content-strategy",
+   "specializations": [
+    {
+     "name": "Content Strategy & Research",
+     "concepts": "audience; pillars; calendar; gap analysis",
+     "tools": "Notion, Ahrefs",
+     "ai_automation": "AI research and calendar drafts",
+     "quality_standard": "audience-fit",
+     "practical_task": "content strategy doc",
+     "evaluation": "traffic; engagement",
+     "dedicated": [],
+     "related": [
+      "content-engine",
+      "market-research"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "content-engine",
+      "market-research"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Copywriting (conversion)",
+     "concepts": "headlines; value proposition; CTAs; objection handling",
+     "tools": "docs, A/B tools",
+     "ai_automation": "AI drafts with human edit",
+     "quality_standard": "clear, truthful claims",
+     "practical_task": "landing page copy",
+     "evaluation": "conversion rate",
+     "dedicated": [
+      "copywriting",
+      "copy-editing"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "copywriting",
+      "copy-editing"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "SEO Content Writing",
+     "concepts": "intent; structure; entities; internal links",
+     "tools": "SEO tools",
+     "ai_automation": "AI outlines and drafts",
+     "quality_standard": "helpful, original content",
+     "practical_task": "pillar article",
+     "evaluation": "organic traffic",
+     "dedicated": [
+      "article-writing",
+      "seo"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "article-writing",
+      "seo"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Technical Writing & Documentation",
+     "concepts": "accuracy; structure; examples; versioning",
+     "tools": "Markdown, docs-as-code",
+     "ai_automation": "AI drafts verified by engineer",
+     "quality_standard": "accurate, testable steps",
+     "practical_task": "README / API docs",
+     "evaluation": "support tickets avoided",
+     "dedicated": [
+      "doc-coauthoring",
+      "architecture-decision-records"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "doc-coauthoring",
+      "architecture-decision-records"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "UX Writing & Microcopy",
+     "concepts": "labels; errors; empty states; tone",
+     "tools": "Figma",
+     "ai_automation": "AI microcopy variants",
+     "quality_standard": "plain language; accessibility",
+     "practical_task": "error-message set",
+     "evaluation": "task success",
+     "dedicated": [],
+     "related": [
+      "copywriting"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "copywriting"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Scriptwriting & Storytelling",
+     "concepts": "hooks; arcs; pacing; CTA",
+     "tools": "docs",
+     "ai_automation": "AI script drafts",
+     "quality_standard": "brand voice fit",
+     "practical_task": "60-second video script",
+     "evaluation": "retention",
+     "dedicated": [],
+     "related": [
+      "content-engine",
+      "article-writing"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "content-engine",
+      "article-writing"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Brand Voice",
+     "concepts": "tone; vocabulary; do/don't; consistency",
+     "tools": "style guides",
+     "ai_automation": "voice profile from real samples",
+     "quality_standard": "consistent voice",
+     "practical_task": "voice guide",
+     "evaluation": "voice consistency score",
+     "dedicated": [
+      "brand-voice"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "brand-voice"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Research Writing & Literature Review",
+     "concepts": "search planning; screening; synthesis; citation checks",
+     "tools": "Zotero, Google Scholar",
+     "ai_automation": "AI-assisted screening with human verification",
+     "quality_standard": "every citation verifiable",
+     "practical_task": "literature review chapter",
+     "evaluation": "source accuracy",
+     "dedicated": [
+      "scientific-thinking-literature-review",
+      "research-ops"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [
+      "external-actions"
+     ],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "scientific-thinking-literature-review",
+      "research-ops"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [
+      "external-actions"
+     ],
+     "pending_sync": []
+    },
+    {
+     "name": "Editorial QA & Fact-Checking",
+     "concepts": "fact verification; sourcing; plagiarism/duplicate checks",
+     "tools": "search, fact-check tools",
+     "ai_automation": "AI flags claims to verify",
+     "quality_standard": "no invented quotes or sources",
+     "practical_task": "fact-check pass",
+     "evaluation": "errors caught pre-publish",
+     "dedicated": [],
+     "related": [
+      "research-ops",
+      "copy-editing"
+     ],
+     "rubrics": [],
+     "rules": [
+      "external-actions"
+     ],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "research-ops",
+      "copy-editing"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [
+      "external-actions"
+     ],
+     "pending_sync": []
+    },
+    {
+     "name": "Case Studies, Whitepapers, Newsletters",
+     "concepts": "problem-solution-result; evidence; narrative",
+     "tools": "docs",
+     "ai_automation": "AI drafts from client facts",
+     "quality_standard": "client-approved facts",
+     "practical_task": "case study",
+     "evaluation": "leads generated",
+     "dedicated": [],
+     "related": [
+      "article-writing",
+      "emails"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "article-writing",
+      "emails"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Content Repurposing",
+     "concepts": "one source to many formats",
+     "tools": "docs",
+     "ai_automation": "AI repurposing pipeline",
+     "quality_standard": "format-appropriate",
+     "practical_task": "blog to social/video/email set",
+     "evaluation": "assets per source",
+     "dedicated": [
+      "content-engine"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "content-engine"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "name": "Graphic & Visual Design",
+   "owner_priority": "P0",
+   "weighted_coverage": 25,
+   "counts": {
+    "COVERED": 1,
+    "PARTIAL": 4,
+    "GAP": 7
+   },
+   "fill_plan": "design-fundamentals knowledge skill (brand, type, colour, layout, packaging, photo) tied to Figma; Anthropic canvas-design (fonts) on demand",
+   "specializations": [
+    {
+     "name": "Graphic Design Fundamentals",
+     "concepts": "hierarchy; balance; contrast; composition; gestalt",
+     "tools": "Figma, Illustrator, Photoshop",
+     "ai_automation": "AI moodboards and layout variants",
+     "quality_standard": "clear hierarchy; legible",
+     "practical_task": "poster/social creative",
+     "evaluation": "clarity tests",
+     "dedicated": [],
+     "related": [
+      "frontend-design",
+      "theme-factory"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "frontend-design",
+      "theme-factory"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Logo Design",
+     "concepts": "symbolism; geometry; negative space; scalability",
+     "tools": "Illustrator, Affinity",
+     "ai_automation": "AI concept exploration",
+     "quality_standard": "works in 1 colour and small sizes",
+     "practical_task": "logo concept set",
+     "evaluation": "recall; versatility",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Brand Identity & Guidelines",
+     "concepts": "visual language; usage rules; tokens",
+     "tools": "Figma",
+     "ai_automation": "AI guideline drafting",
+     "quality_standard": "documented, consistent",
+     "practical_task": "brand guidelines doc",
+     "evaluation": "consistency across touchpoints",
+     "dedicated": [],
+     "related": [
+      "theme-factory",
+      "brand-voice"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "theme-factory",
+      "brand-voice"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Typography",
+     "concepts": "kerning; tracking; leading; pairing; Arabic/Urdu type",
+     "tools": "Google Fonts, Glyphs",
+     "ai_automation": "AI pairing suggestions",
+     "quality_standard": "readable; RTL support",
+     "practical_task": "type system for brand",
+     "evaluation": "readability",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Color Theory",
+     "concepts": "hue; saturation; value; contrast; palettes; accessibility",
+     "tools": "Figma, Coolors",
+     "ai_automation": "AI palette generation with contrast check",
+     "quality_standard": "WCAG contrast",
+     "practical_task": "brand palette",
+     "evaluation": "contrast pass rate",
+     "dedicated": [],
+     "related": [
+      "theme-factory",
+      "accessibility"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "theme-factory",
+      "accessibility"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Layout & Grid Systems",
+     "concepts": "grids; whitespace; alignment; responsive",
+     "tools": "Figma",
+     "ai_automation": "AI layout suggestions",
+     "quality_standard": "consistent grid",
+     "practical_task": "page layout system",
+     "evaluation": "visual consistency",
+     "dedicated": [],
+     "related": [
+      "frontend-design"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "frontend-design"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Illustration & Icons",
+     "concepts": "vector vs raster; style consistency",
+     "tools": "Illustrator, Procreate",
+     "ai_automation": "AI illustration assets (licence check)",
+     "quality_standard": "consistent style; licensed",
+     "practical_task": "icon set",
+     "evaluation": "style consistency",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Packaging & Print Design",
+     "concepts": "dielines; CMYK; bleed; resolution; materials; prepress",
+     "tools": "Illustrator, InDesign",
+     "ai_automation": "AI mockups; human prepress check",
+     "quality_standard": "print-ready files",
+     "practical_task": "packaging dieline and label",
+     "evaluation": "print proof accuracy",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Infographics & Data Visualisation",
+     "concepts": "information hierarchy; chart choice",
+     "tools": "Figma, Datawrapper",
+     "ai_automation": "AI chart drafts",
+     "quality_standard": "accurate encoding",
+     "practical_task": "one-page infographic",
+     "evaluation": "comprehension",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Photo Editing & Product Photography",
+     "concepts": "lighting; retouching; colour accuracy; backgrounds",
+     "tools": "Photoshop, Lightroom",
+     "ai_automation": "AI background removal and enhancement",
+     "quality_standard": "colour-accurate product images",
+     "practical_task": "product image set",
+     "evaluation": "return rate; conversion",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "3D Design & Rendering",
+     "concepts": "modeling; texturing; lighting; rendering",
+     "tools": "Blender",
+     "ai_automation": "AI-assisted textures",
+     "quality_standard": "render quality",
+     "practical_task": "product 3D render",
+     "evaluation": "realism",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Design Systems",
+     "concepts": "tokens; components; documentation; governance",
+     "tools": "Figma, Storybook",
+     "ai_automation": "design-to-code sync",
+     "quality_standard": "reusable, accessible components",
+     "practical_task": "token + component library",
+     "evaluation": "reuse rate",
+     "dedicated": [
+      "figma-to-component"
+     ],
+     "related": [],
+     "rubrics": [
+      "design-system"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "figma-to-component"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "design-system"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "name": "Video, Audio & Motion",
+   "owner_priority": "P0",
+   "weighted_coverage": 14,
+   "counts": {
+    "COVERED": 1,
+    "PARTIAL": 1,
+    "GAP": 9
+   },
+   "fill_plan": "video-craft knowledge skill (camera, lighting, editing, grading, sound) feeding HyperFrames; ECC video-editing (FFmpeg) after review",
+   "specializations": [
+    {
+     "name": "Cinematography (camera, framing)",
+     "concepts": "angles; movements; composition; rule of thirds; depth of field; focal length",
+     "tools": "camera, gimbal",
+     "ai_automation": "AI shot lists and storyboards",
+     "quality_standard": "intentional framing",
+     "practical_task": "shot list for a product video",
+     "evaluation": "viewer retention",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Lighting",
+     "concepts": "three-point; key/fill/back; hard vs soft; colour temperature; practicals",
+     "tools": "LED panels, softboxes",
+     "ai_automation": "AI lighting plans from references",
+     "quality_standard": "consistent exposure and colour",
+     "practical_task": "lighting setup for product shots",
+     "evaluation": "exposure consistency",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Video Editing Craft",
+     "concepts": "continuity; match cuts; J/L cuts; pacing; montage; B-roll; multicam",
+     "tools": "Premiere Pro, DaVinci Resolve, CapCut",
+     "ai_automation": "AI rough cuts and transcript editing",
+     "quality_standard": "clear story and pacing",
+     "practical_task": "60-second promo edit",
+     "evaluation": "completion rate",
+     "dedicated": [],
+     "related": [
+      "hyperframes",
+      "media-use"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Colour Correction & Grading",
+     "concepts": "exposure; white balance; LUTs; scopes; looks",
+     "tools": "DaVinci Resolve",
+     "ai_automation": "AI auto-grade with human review",
+     "quality_standard": "consistent, accurate colour",
+     "practical_task": "graded product video",
+     "evaluation": "consistency across shots",
+     "dedicated": [],
+     "related": [
+      "media-use"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Motion Graphics & Animation",
+     "concepts": "keyframes; easing; graph editor; kinetic typography; 2D/3D",
+     "tools": "After Effects, HyperFrames, Blender",
+     "ai_automation": "AI-assisted motion templates",
+     "quality_standard": "smooth, legible motion",
+     "practical_task": "animated title/logo sting",
+     "evaluation": "polish; render performance",
+     "dedicated": [
+      "hyperframes",
+      "hyperframes-registry",
+      "remotion-to-hyperframes"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Programmatic / HTML Video",
+     "concepts": "HTML-to-video; timelines; captions; data-driven video",
+     "tools": "HyperFrames, Remotion",
+     "ai_automation": "scripted video generation",
+     "quality_standard": "reproducible renders",
+     "practical_task": "template-driven social videos",
+     "evaluation": "render success; time per video",
+     "dedicated": [
+      "hyperframes",
+      "hyperframes-cli"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Presentations & Live Decks",
+     "concepts": "narrative; fragments; speaker notes",
+     "tools": "HyperFrames slideshow",
+     "ai_automation": "AI deck generation",
+     "quality_standard": "clear narrative",
+     "practical_task": "client presentation",
+     "evaluation": "audience clarity",
+     "dedicated": [
+      "slideshow",
+      "theme-factory"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "theme-factory"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Sound Design & Audio",
+     "concepts": "mixing; noise reduction; music; SFX; voiceover",
+     "tools": "Audition, Resolve Fairlight",
+     "ai_automation": "AI voiceover and cleanup (external services)",
+     "quality_standard": "clean levels; licensed audio",
+     "practical_task": "mixed voiceover track",
+     "evaluation": "loudness standards",
+     "dedicated": [],
+     "related": [
+      "media-use"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Subtitles & Transcription",
+     "concepts": "timing; readability; multilingual; RTL",
+     "tools": "Whisper, captions tools",
+     "ai_automation": "AI transcription and translation",
+     "quality_standard": "accurate, readable captions",
+     "practical_task": "captioned video in EN/AR/UR",
+     "evaluation": "word error rate",
+     "dedicated": [],
+     "related": [
+      "media-use",
+      "hyperframes"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "VFX & Compositing",
+     "concepts": "chroma key; rotoscoping; tracking; stabilisation",
+     "tools": "After Effects, Fusion",
+     "ai_automation": "AI rotoscoping/cutouts",
+     "quality_standard": "clean composites",
+     "practical_task": "green-screen composite",
+     "evaluation": "artefact-free",
+     "dedicated": [],
+     "related": [
+      "media-use"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Storyboarding & Pre-production",
+     "concepts": "shot lists; storyboards; scripts",
+     "tools": "Figma, Boords",
+     "ai_automation": "AI storyboards",
+     "quality_standard": "clear intent",
+     "practical_task": "storyboard for campaign video",
+     "evaluation": "production rework",
+     "dedicated": [],
+     "related": [
+      "content-engine",
+      "figma"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "content-engine"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "name": "UI/UX & Product Design",
+   "owner_priority": "P1",
+   "weighted_coverage": 35,
+   "counts": {
+    "COVERED": 2,
+    "PARTIAL": 3,
+    "GAP": 5
+   },
+   "fill_plan": "UX-research skill set (research, personas/JTBD, IA, usability testing) as knowledge skills",
+   "specializations": [
+    {
+     "name": "User Research",
+     "concepts": "interviews; surveys; ethnography; synthesis",
+     "tools": "Maze, Dovetail",
+     "ai_automation": "AI transcription and theme synthesis",
+     "quality_standard": "unbiased sampling",
+     "practical_task": "interview study and insight report",
+     "evaluation": "insights acted on",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Personas, JTBD & Journey Mapping",
+     "concepts": "personas; jobs to be done; journey maps; pain points",
+     "tools": "Miro, Figma",
+     "ai_automation": "AI persona drafts from research",
+     "quality_standard": "evidence-based",
+     "practical_task": "journey map",
+     "evaluation": "friction points found",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Information Architecture & User Flows",
+     "concepts": "sitemaps; navigation; card sorting; flows",
+     "tools": "Optimal Workshop, Figma",
+     "ai_automation": "AI IA suggestions",
+     "quality_standard": "findability",
+     "practical_task": "sitemap and key flows",
+     "evaluation": "task findability",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Wireframing & Prototyping",
+     "concepts": "low/high fidelity; interactions; prototypes",
+     "tools": "Figma",
+     "ai_automation": "AI wireframes from prompts",
+     "quality_standard": "clear intent",
+     "practical_task": "clickable prototype",
+     "evaluation": "usability pass rate",
+     "dedicated": [],
+     "related": [
+      "figma-to-component"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "figma-to-component"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Usability Testing & Heuristic Evaluation",
+     "concepts": "task success; Nielsen heuristics; think-aloud",
+     "tools": "Maze, Lookback, web-qa",
+     "ai_automation": "AI-assisted analysis; automated checks",
+     "quality_standard": "reproducible findings",
+     "practical_task": "usability test report",
+     "evaluation": "task success; SUS",
+     "dedicated": [],
+     "related": [
+      "web-qa",
+      "webapp-testing"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "web-qa",
+      "webapp-testing"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Accessibility (WCAG)",
+     "concepts": "WCAG 2.2 AA; ARIA; keyboard; contrast; screen readers",
+     "tools": "axe, NVDA",
+     "ai_automation": "automated checks plus manual review",
+     "quality_standard": "WCAG 2.2 AA",
+     "practical_task": "accessibility audit and fixes",
+     "evaluation": "violations resolved",
+     "dedicated": [
+      "accessibility",
+      "a11y-architect",
+      "web-qa"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "accessibility",
+      "a11y-architect",
+      "web-qa"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "UI Visual Design",
+     "concepts": "hierarchy; spacing; typography; colour; components",
+     "tools": "Figma",
+     "ai_automation": "AI UI generation with design-system constraints",
+     "quality_standard": "consistent with design system",
+     "practical_task": "screen designs",
+     "evaluation": "design review pass",
+     "dedicated": [],
+     "related": [
+      "frontend-design",
+      "theme-factory"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "frontend-design",
+      "theme-factory"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Design Tokens & Design-to-Code",
+     "concepts": "tokens; variables; component mapping; visual diff",
+     "tools": "Figma MCP, Storybook",
+     "ai_automation": "design-to-code agents",
+     "quality_standard": "tokens match design",
+     "practical_task": "Figma frame to tested component",
+     "evaluation": "visual diff within threshold",
+     "dedicated": [
+      "figma-to-component"
+     ],
+     "related": [],
+     "rubrics": [
+      "design-system",
+      "ux-design",
+      "product-design"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "figma-to-component"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "design-system",
+      "ux-design",
+      "product-design"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Interaction & Micro-interactions",
+     "concepts": "feedback; motion; states; easing",
+     "tools": "Framer, Lottie",
+     "ai_automation": "AI motion specs",
+     "quality_standard": "purposeful, accessible motion",
+     "practical_task": "interaction spec",
+     "evaluation": "perceived performance",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Conversational & AI Interface Design",
+     "concepts": "prompts; turn-taking; guardrails; multimodal",
+     "tools": "Voiceflow",
+     "ai_automation": "AI conversation design",
+     "quality_standard": "safe, clear flows",
+     "practical_task": "chat flow",
+     "evaluation": "resolution rate",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "name": "Frontend Engineering",
+   "owner_priority": "P0",
+   "weighted_coverage": 43,
+   "counts": {
+    "COVERED": 4,
+    "PARTIAL": 5,
+    "GAP": 6
+   },
+   "fill_plan": "3D/animation skill (Three.js, GSAP) from a reviewed repo or written knowledge skill; Vercel react-best-practices after licence check",
+   "specializations": [
+    {
+     "name": "HTML & Semantic Markup",
+     "concepts": "document structure; landmarks; forms; semantics",
+     "tools": "validators",
+     "ai_automation": "AI semantic cleanup",
+     "quality_standard": "valid, semantic HTML",
+     "practical_task": "semantic page template",
+     "evaluation": "validator errors",
+     "dedicated": [],
+     "related": [
+      "accessibility"
+     ],
+     "rubrics": [
+      "html"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "accessibility"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "html"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "CSS & Layout",
+     "concepts": "box model; flexbox; grid; positioning; responsive",
+     "tools": "DevTools, Tailwind",
+     "ai_automation": "AI CSS refactors",
+     "quality_standard": "responsive, maintainable CSS",
+     "practical_task": "responsive layout",
+     "evaluation": "layout shift; breakpoints",
+     "dedicated": [],
+     "related": [
+      "frontend-design"
+     ],
+     "rubrics": [
+      "css"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "frontend-design"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "css"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "JavaScript & TypeScript",
+     "concepts": "scope; closures; event loop; generics; inference",
+     "tools": "TypeScript, ESLint",
+     "ai_automation": "AI-assisted typing and refactors",
+     "quality_standard": "strict TS, no any",
+     "practical_task": "typed utility library",
+     "evaluation": "type coverage",
+     "dedicated": [
+      "typescript-reviewer"
+     ],
+     "related": [
+      "nextjs-typescript-engineering"
+     ],
+     "rubrics": [
+      "javascript",
+      "typescript"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "typescript-reviewer"
+     ],
+     "found_related": [
+      "nextjs-typescript-engineering"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "javascript",
+      "typescript"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "React & Next.js",
+     "concepts": "components; hooks; RSC; SSR/SSG/ISR; routing; server actions",
+     "tools": "Next.js, React",
+     "ai_automation": "AI scaffolding with review",
+     "quality_standard": "server/client boundaries correct",
+     "practical_task": "Next.js feature with tests",
+     "evaluation": "CWV; bug rate",
+     "dedicated": [
+      "nextjs-typescript-engineering",
+      "typescript-reviewer"
+     ],
+     "related": [],
+     "rubrics": [
+      "react",
+      "nextjs"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "nextjs-typescript-engineering",
+      "typescript-reviewer"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "react",
+      "nextjs"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Angular",
+     "concepts": "modules; DI; RxJS; signals",
+     "tools": "Angular CLI",
+     "ai_automation": "AI migration helpers",
+     "quality_standard": "framework conventions",
+     "practical_task": "Angular feature",
+     "evaluation": "build/test pass",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "angular"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "angular"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "State Management",
+     "concepts": "Redux; Zustand; context; server state",
+     "tools": "Redux Toolkit, TanStack Query",
+     "ai_automation": "AI state-flow review",
+     "quality_standard": "predictable state",
+     "practical_task": "state refactor",
+     "evaluation": "re-render count",
+     "dedicated": [],
+     "related": [
+      "nextjs-typescript-engineering"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "nextjs-typescript-engineering"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Frontend Performance",
+     "concepts": "lazy loading; code splitting; rendering; images; fonts",
+     "tools": "Lighthouse, WebPageTest",
+     "ai_automation": "automated audits (web-qa)",
+     "quality_standard": "CWV thresholds",
+     "practical_task": "performance fix pass",
+     "evaluation": "LCP/INP/CLS",
+     "dedicated": [],
+     "related": [
+      "web-qa",
+      "seo"
+     ],
+     "rubrics": [
+      "frontend-performance-best-practices"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "web-qa",
+      "seo"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "frontend-performance-best-practices"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Browser Engineering",
+     "concepts": "DOM; CSSOM; rendering pipeline; event loop",
+     "tools": "DevTools",
+     "ai_automation": "AI explanation/debug",
+     "quality_standard": "correct mental model",
+     "practical_task": "render-path analysis",
+     "evaluation": "jank reduction",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Animation (CSS, GSAP, Framer Motion)",
+     "concepts": "timelines; easing; scroll animation; reduced motion",
+     "tools": "GSAP, Framer Motion",
+     "ai_automation": "AI animation snippets",
+     "quality_standard": "respects prefers-reduced-motion",
+     "practical_task": "scroll animation section",
+     "evaluation": "frame rate",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "3D Web (Three.js, WebGL, WebGPU, shaders)",
+     "concepts": "scene graph; cameras; lighting; materials; GLSL; raycasting; real-time rendering",
+     "tools": "Three.js, R3F, Blender",
+     "ai_automation": "AI shader/scene help",
+     "quality_standard": "performant at 60fps",
+     "practical_task": "3D product viewer",
+     "evaluation": "frame rate; load size",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Data Visualisation (D3, Canvas, SVG)",
+     "concepts": "scales; encodings; interaction",
+     "tools": "D3, Chart.js",
+     "ai_automation": "AI chart code",
+     "quality_standard": "accurate encodings",
+     "practical_task": "interactive chart",
+     "evaluation": "comprehension",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Frontend Testing",
+     "concepts": "unit; component; E2E; visual regression",
+     "tools": "Vitest, Jest, Playwright",
+     "ai_automation": "AI test generation",
+     "quality_standard": "stable tests",
+     "practical_task": "Playwright suite",
+     "evaluation": "flake rate",
+     "dedicated": [
+      "e2e-testing",
+      "webapp-testing",
+      "web-qa"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "e2e-testing",
+      "webapp-testing",
+      "web-qa"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "PWA & Offline",
+     "concepts": "service workers; caching; manifest",
+     "tools": "Workbox",
+     "ai_automation": "AI SW review",
+     "quality_standard": "safe caching",
+     "practical_task": "installable PWA",
+     "evaluation": "offline success",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Mobile (React Native, Expo)",
+     "concepts": "navigation; native modules; performance",
+     "tools": "Expo",
+     "ai_automation": "AI scaffolding",
+     "quality_standard": "platform guidelines",
+     "practical_task": "mobile screen set",
+     "evaluation": "crash-free sessions",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "CMS Frontend (WordPress blocks/themes, Umbraco backoffice)",
+     "concepts": "block.json; theme.json; backoffice extensions",
+     "tools": "wp-scripts, Vite",
+     "ai_automation": "AI scaffolding with triage",
+     "quality_standard": "CMS coding standards",
+     "practical_task": "block, theme or backoffice extension",
+     "evaluation": "editor usability",
+     "dedicated": [
+      "wp-block-development",
+      "wp-block-themes",
+      "umbraco-backoffice",
+      "umbraco-dashboard",
+      "umbraco-property-editor-ui"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "wp-block-development",
+      "wp-block-themes",
+      "umbraco-backoffice",
+      "umbraco-dashboard",
+      "umbraco-property-editor-ui"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "name": "Backend Engineering",
+   "owner_priority": "P0",
+   "weighted_coverage": 77,
+   "counts": {
+    "COVERED": 7,
+    "PARTIAL": 6,
+    "GAP": 0
+   },
+   "fill_plan": "DDD/CQRS/messaging knowledge skills; only if a project needs them",
+   "specializations": [
+    {
+     "name": "C# / .NET & ASP.NET Core",
+     "concepts": "DI; middleware; minimal APIs; async; EF Core; Dapper",
+     "tools": ".NET SDK, Rider",
+     "ai_automation": "AI scaffolding plus independent review",
+     "quality_standard": "analyzers clean; tests pass",
+     "practical_task": "ASP.NET Core endpoint with tests",
+     "evaluation": "build/test pass; defects",
+     "dedicated": [
+      "dotnet-enterprise-engineering",
+      "dotnet-patterns",
+      "csharp-testing",
+      "csharp-reviewer",
+      "dotnet-backend-architect"
+     ],
+     "related": [],
+     "rubrics": [
+      "aspnet-core"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "dotnet-enterprise-engineering",
+      "dotnet-patterns",
+      "csharp-testing",
+      "csharp-reviewer",
+      "dotnet-backend-architect"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "aspnet-core"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "API Engineering (REST)",
+     "concepts": "resource design; status codes; versioning; pagination; errors",
+     "tools": "OpenAPI, Postman",
+     "ai_automation": "AI contract drafting",
+     "quality_standard": "consistent contract",
+     "practical_task": "API design review",
+     "evaluation": "breaking-change rate",
+     "dedicated": [
+      "api-design",
+      "api-security-audit"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "api-design",
+      "api-security-audit"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "GraphQL & gRPC",
+     "concepts": "schemas; resolvers; N+1; protobuf",
+     "tools": "Apollo, gRPC",
+     "ai_automation": "AI schema review",
+     "quality_standard": "schema governance",
+     "practical_task": "GraphQL endpoint",
+     "evaluation": "query cost",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "graphql"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "graphql"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Databases (SQL/NoSQL, indexing, transactions)",
+     "concepts": "normalisation; indexes; isolation; migrations",
+     "tools": "SQL Server, PostgreSQL, MongoDB",
+     "ai_automation": "AI query review",
+     "quality_standard": "safe migrations; indexed queries",
+     "practical_task": "schema + migration + indexes",
+     "evaluation": "query time; lock waits",
+     "dedicated": [
+      "database-engineering",
+      "postgres-patterns",
+      "database-migrations",
+      "database-reviewer"
+     ],
+     "related": [],
+     "rubrics": [
+      "sql",
+      "postgresql-dba",
+      "mongodb"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "database-engineering",
+      "postgres-patterns",
+      "database-migrations",
+      "database-reviewer"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "sql",
+      "postgresql-dba",
+      "mongodb"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Architecture (Clean, Hexagonal, DDD, CQRS)",
+     "concepts": "boundaries; aggregates; ports/adapters; CQRS; event sourcing",
+     "tools": "diagrams",
+     "ai_automation": "AI ADR drafting",
+     "quality_standard": "justified patterns only",
+     "practical_task": "architecture decision record",
+     "evaluation": "change cost",
+     "dedicated": [
+      "principal-architect",
+      "architecture-decision-records"
+     ],
+     "related": [],
+     "rubrics": [
+      "software-design-architecture",
+      "software-architect"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "principal-architect",
+      "architecture-decision-records"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "software-design-architecture",
+      "software-architect"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Distributed Systems & Messaging",
+     "concepts": "consistency; sagas; idempotency; RabbitMQ; Kafka",
+     "tools": "RabbitMQ, Kafka",
+     "ai_automation": "AI failure-mode review",
+     "quality_standard": "idempotent handlers",
+     "practical_task": "event-driven flow",
+     "evaluation": "message loss; latency",
+     "dedicated": [],
+     "related": [
+      "dotnet-enterprise-engineering"
+     ],
+     "rubrics": [
+      "system-design"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "dotnet-enterprise-engineering"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "system-design"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Caching (Redis)",
+     "concepts": "invalidation; stampede; TTL; keys",
+     "tools": "Redis",
+     "ai_automation": "AI cache review",
+     "quality_standard": "defined invalidation",
+     "practical_task": "cache layer",
+     "evaluation": "hit rate",
+     "dedicated": [],
+     "related": [
+      "backend-performance"
+     ],
+     "rubrics": [
+      "redis"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "backend-performance"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "redis"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Authentication & Authorization",
+     "concepts": "OAuth2; OIDC; JWT; RBAC/ABAC; ownership checks",
+     "tools": "IdentityServer, Entra ID",
+     "ai_automation": "AI authz review",
+     "quality_standard": "object-level checks everywhere",
+     "practical_task": "authz review of endpoints",
+     "evaluation": "BOLA findings",
+     "dedicated": [
+      "api-security-audit",
+      "security-reviewer"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "api-security-audit",
+      "security-reviewer"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Backend Performance",
+     "concepts": "profiling; query optimisation; async throughput",
+     "tools": "dotnet-trace, EXPLAIN",
+     "ai_automation": "AI hot-path analysis",
+     "quality_standard": "measured before/after",
+     "practical_task": "performance review",
+     "evaluation": "p95 latency",
+     "dedicated": [
+      "backend-performance",
+      "performance-reviewer"
+     ],
+     "related": [],
+     "rubrics": [
+      "backend-performance-best-practices"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "backend-performance",
+      "performance-reviewer"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "backend-performance-best-practices"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Reliability & Resilience",
+     "concepts": "retries; circuit breakers; timeouts; idempotency",
+     "tools": "Polly",
+     "ai_automation": "AI resilience review",
+     "quality_standard": "bounded retries",
+     "practical_task": "resilience policy",
+     "evaluation": "error budget",
+     "dedicated": [],
+     "related": [
+      "dotnet-enterprise-engineering"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "dotnet-enterprise-engineering"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Integrations & Webhooks",
+     "concepts": "third-party APIs; webhooks; signatures; retries",
+     "tools": "Postman",
+     "ai_automation": "AI client generation",
+     "quality_standard": "verified signatures",
+     "practical_task": "integration with failure handling",
+     "evaluation": "delivery success",
+     "dedicated": [],
+     "related": [
+      "api-design"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "api-design"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "CMS Backends (Umbraco, Sitecore, WordPress)",
+     "concepts": "composers; Helix; Unicorn/SCS; hooks; REST routes",
+     "tools": "Umbraco, Sitecore, WP-CLI",
+     "ai_automation": "AI conventions-aware scaffolding",
+     "quality_standard": "follows solution conventions",
+     "practical_task": "feature in each CMS",
+     "evaluation": "defects; deploy success",
+     "dedicated": [
+      "umbraco-delivery-conventions",
+      "sitecore-helix-unicorn",
+      "umbraco-specialist",
+      "sitecore-specialist",
+      "wp-plugin-development",
+      "wp-rest-api",
+      "cms-content-modeling"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "umbraco-delivery-conventions",
+      "sitecore-helix-unicorn",
+      "umbraco-specialist",
+      "sitecore-specialist",
+      "wp-plugin-development",
+      "wp-rest-api",
+      "cms-content-modeling"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Python / Node / Java / Go",
+     "concepts": "language idioms; frameworks",
+     "tools": "Django, Express",
+     "ai_automation": "AI scaffolding",
+     "quality_standard": "framework conventions",
+     "practical_task": "service in chosen language",
+     "evaluation": "test pass",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "python",
+      "django",
+      "nodejs",
+      "backend",
+      "full-stack"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "python",
+      "django",
+      "nodejs",
+      "backend",
+      "full-stack"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "name": "QA & Software Testing",
+   "owner_priority": "P0",
+   "weighted_coverage": 77,
+   "counts": {
+    "COVERED": 8,
+    "PARTIAL": 4,
+    "GAP": 1
+   },
+   "fill_plan": "load-testing (k6) skill, contract/mutation testing on demand",
+   "specializations": [
+    {
+     "name": "Test Design & Manual/Exploratory Testing",
+     "concepts": "test cases; boundary analysis; exploratory charters",
+     "tools": "TestRail",
+     "ai_automation": "AI test-case generation from requirements",
+     "quality_standard": "risk-based coverage",
+     "practical_task": "test plan and cases",
+     "evaluation": "defects found pre-release",
+     "dedicated": [
+      "qa-tdd-engineer"
+     ],
+     "related": [],
+     "rubrics": [
+      "qa"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "qa-tdd-engineer"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "qa"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Unit Testing & TDD",
+     "concepts": "red-green-refactor; isolation; mocks",
+     "tools": "xUnit, Vitest, pytest",
+     "ai_automation": "AI test drafts",
+     "quality_standard": "tests fail without the change",
+     "practical_task": "TDD feature",
+     "evaluation": "coverage of behaviour",
+     "dedicated": [
+      "tdd-workflow",
+      "csharp-testing"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "tdd-workflow",
+      "csharp-testing"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Integration & API Testing",
+     "concepts": "contracts; status codes; schemas",
+     "tools": "Postman, Newman",
+     "ai_automation": "AI API test generation",
+     "quality_standard": "contract-checked",
+     "practical_task": "API test collection",
+     "evaluation": "regression catches",
+     "dedicated": [],
+     "related": [
+      "e2e-testing",
+      "api-design"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "e2e-testing",
+      "api-design"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "End-to-End & UI Automation",
+     "concepts": "page objects; stable selectors; flake control",
+     "tools": "Playwright",
+     "ai_automation": "AI test authoring and self-healing",
+     "quality_standard": "stable, fast tests",
+     "practical_task": "E2E suite",
+     "evaluation": "flake rate",
+     "dedicated": [
+      "e2e-testing",
+      "webapp-testing",
+      "web-qa"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "e2e-testing",
+      "webapp-testing",
+      "web-qa"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Smoke & Regression Testing",
+     "concepts": "critical paths; baseline comparison",
+     "tools": "web-qa",
+     "ai_automation": "automated crawl and diff",
+     "quality_standard": "repeatable",
+     "practical_task": "smoke run on a URL; compare two URLs",
+     "evaluation": "high-severity findings",
+     "dedicated": [
+      "web-qa",
+      "qa-smoke-and-compare",
+      "web-qa-tester"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "web-qa",
+      "qa-smoke-and-compare",
+      "web-qa-tester"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Visual Regression",
+     "concepts": "screenshot diff; thresholds; dynamic masking",
+     "tools": "Playwright, pixelmatch",
+     "ai_automation": "automated pixel diffs",
+     "quality_standard": "threshold per page",
+     "practical_task": "baseline vs new screenshots",
+     "evaluation": "diff percent",
+     "dedicated": [
+      "web-qa"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "web-qa"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Accessibility Testing",
+     "concepts": "axe; keyboard; screen readers",
+     "tools": "axe, NVDA",
+     "ai_automation": "automated axe in crawl",
+     "quality_standard": "WCAG 2.2 AA",
+     "practical_task": "a11y regression run",
+     "evaluation": "violations",
+     "dedicated": [
+      "web-qa",
+      "accessibility"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "web-qa",
+      "accessibility"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Performance, Load & Stress Testing",
+     "concepts": "load profiles; spikes; bottlenecks",
+     "tools": "k6, JMeter",
+     "ai_automation": "AI scenario generation",
+     "quality_standard": "targets defined first",
+     "practical_task": "load test on test env only",
+     "evaluation": "p95/error rate",
+     "dedicated": [],
+     "related": [
+      "backend-performance"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "backend-performance"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Security Testing",
+     "concepts": "SAST; SCA; secrets; local DAST",
+     "tools": "Semgrep, ZAP",
+     "ai_automation": "automated gate",
+     "quality_standard": "authorised targets only",
+     "practical_task": "security gate run",
+     "evaluation": "findings by severity",
+     "dedicated": [
+      "security-gate",
+      "security-assessment"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "security-gate",
+      "security-assessment"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Compatibility (browsers, devices, viewports)",
+     "concepts": "viewport matrix; browser matrix",
+     "tools": "Playwright, BrowserStack",
+     "ai_automation": "automated viewport runs",
+     "quality_standard": "supported matrix defined",
+     "practical_task": "multi-viewport run",
+     "evaluation": "layout defects",
+     "dedicated": [],
+     "related": [
+      "web-qa"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "web-qa"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Code Review & Verification",
+     "concepts": "diff review; independent reviewer; verification loop",
+     "tools": "git diff",
+     "ai_automation": "independent reviewer agents",
+     "quality_standard": "author never approves own work",
+     "practical_task": "review of a diff",
+     "evaluation": "defects escaped",
+     "dedicated": [
+      "independent-code-review",
+      "verification-loop",
+      "csharp-reviewer",
+      "typescript-reviewer",
+      "silent-failure-hunter"
+     ],
+     "related": [],
+     "rubrics": [
+      "code-review"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "independent-code-review",
+      "verification-loop",
+      "csharp-reviewer",
+      "typescript-reviewer",
+      "silent-failure-hunter"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "code-review"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Contract, Mutation & Chaos Testing",
+     "concepts": "consumer contracts; mutants; fault injection",
+     "tools": "Pact, Stryker",
+     "ai_automation": "AI mutant triage",
+     "quality_standard": "defined blast radius",
+     "practical_task": "contract test",
+     "evaluation": "mutation score",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Test Data Management",
+     "concepts": "synthetic data; masking; fixtures",
+     "tools": "Bogus, Faker",
+     "ai_automation": "AI synthetic data",
+     "quality_standard": "no production data",
+     "practical_task": "fixture set",
+     "evaluation": "data realism",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [
+      "data-governance"
+     ],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [
+      "data-governance"
+     ],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "name": "Cybersecurity",
+   "owner_priority": "P0",
+   "weighted_coverage": 61,
+   "counts": {
+    "COVERED": 6,
+    "PARTIAL": 5,
+    "GAP": 3
+   },
+   "fill_plan": "incident-response/cloud-security/crypto knowledge skills (defensive only); governance checklists",
+   "specializations": [
+    {
+     "name": "Application Security & Secure Coding",
+     "concepts": "OWASP Top 10; input validation; output encoding; secrets",
+     "tools": "Semgrep, SonarQube",
+     "ai_automation": "AI-assisted review plus scanners",
+     "quality_standard": "OWASP ASVS-aligned",
+     "practical_task": "security review of a change",
+     "evaluation": "findings fixed; escaped defects",
+     "dedicated": [
+      "security-assessment",
+      "api-security-audit",
+      "security-reviewer"
+     ],
+     "related": [],
+     "rubrics": [
+      "cyber-security"
+     ],
+     "rules": [
+      "security-first"
+     ],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "security-assessment",
+      "api-security-audit",
+      "security-reviewer"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "cyber-security"
+     ],
+     "found_rules": [
+      "security-first"
+     ],
+     "pending_sync": []
+    },
+    {
+     "name": "Web Security (XSS, CSRF, SSRF, injection)",
+     "concepts": "injection; XSS; CSRF; SSRF; redirects; uploads",
+     "tools": "ZAP, Burp (authorised only)",
+     "ai_automation": "automated local DAST",
+     "quality_standard": "authorised targets only",
+     "practical_task": "web hardening pass",
+     "evaluation": "ZAP alerts",
+     "dedicated": [
+      "security-gate",
+      "api-security-audit"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "security-gate",
+      "api-security-audit"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "API Security",
+     "concepts": "BOLA; mass assignment; rate limits; authN/authZ",
+     "tools": "Postman, ZAP",
+     "ai_automation": "AI authz review",
+     "quality_standard": "OWASP API Top 10",
+     "practical_task": "API security audit",
+     "evaluation": "authz defects",
+     "dedicated": [
+      "api-security-audit"
+     ],
+     "related": [],
+     "rubrics": [
+      "API Security Best Practices"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "api-security-audit"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "API Security Best Practices"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "DevSecOps & Supply Chain",
+     "concepts": "SCA; SBOM; secrets scanning; pinned actions",
+     "tools": "OSV, Trivy, Gitleaks",
+     "ai_automation": "pipeline gate automation",
+     "quality_standard": "pinned versions",
+     "practical_task": "pipeline security gate",
+     "evaluation": "blocking findings",
+     "dedicated": [
+      "devsecops",
+      "security-gate"
+     ],
+     "related": [],
+     "rubrics": [
+      "devsecops"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "devsecops",
+      "security-gate"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "devsecops"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Secrets Management",
+     "concepts": "rotation; vaults; scanning; history",
+     "tools": "Gitleaks, Key Vault",
+     "ai_automation": "automated scanning",
+     "quality_standard": "no secrets in repos",
+     "practical_task": "secrets scan and rotation plan",
+     "evaluation": "leaks found",
+     "dedicated": [
+      "security-gate"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [
+      "privacy-and-secrets"
+     ],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "security-gate"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [
+      "privacy-and-secrets"
+     ],
+     "pending_sync": []
+    },
+    {
+     "name": "Edge & Hardening (headers, CSP, WAF, CDN)",
+     "concepts": "CSP; HSTS; forwarded headers; backoffice exposure; allowed hosts",
+     "tools": "Azure Front Door, WAF",
+     "ai_automation": "automated header audit (web-qa)",
+     "quality_standard": "defence in depth",
+     "practical_task": "hardening review",
+     "evaluation": "header/exposure findings",
+     "dedicated": [
+      "deployment-environments-and-edge",
+      "web-qa"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "deployment-environments-and-edge",
+      "web-qa"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Threat Modeling",
+     "concepts": "STRIDE; trust boundaries; abuse cases",
+     "tools": "diagrams",
+     "ai_automation": "AI-assisted threat enumeration",
+     "quality_standard": "documented assumptions",
+     "practical_task": "threat model for a feature",
+     "evaluation": "mitigated threats",
+     "dedicated": [],
+     "related": [
+      "security-assessment"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "security-assessment"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Identity Security (IAM, MFA, SSO, OIDC)",
+     "concepts": "OIDC; tenant restriction; 2FA; session management",
+     "tools": "Entra ID",
+     "ai_automation": "AI config review",
+     "quality_standard": "least privilege; server-side enforcement",
+     "practical_task": "backoffice auth review",
+     "evaluation": "unauthorised access paths",
+     "dedicated": [],
+     "related": [
+      "api-security-audit",
+      "deployment-environments-and-edge"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "api-security-audit",
+      "deployment-environments-and-edge"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Cryptography",
+     "concepts": "hashing; encryption; signatures; key management",
+     "tools": "libsodium, .NET crypto",
+     "ai_automation": "AI misuse detection",
+     "quality_standard": "no custom crypto",
+     "practical_task": "crypto usage review",
+     "evaluation": "weak primitives found",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Cloud Security",
+     "concepts": "IAM; misconfiguration; storage exposure",
+     "tools": "Defender for Cloud",
+     "ai_automation": "AI config review",
+     "quality_standard": "CIS benchmarks",
+     "practical_task": "cloud config review",
+     "evaluation": "misconfigurations",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "aws-best-practices"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "aws-best-practices"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Network Security",
+     "concepts": "firewalls; segmentation; TLS",
+     "tools": "Wireshark",
+     "ai_automation": "AI log triage",
+     "quality_standard": "segmentation",
+     "practical_task": "network exposure review",
+     "evaluation": "open ports",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "network-engineer",
+      "cyber-security"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "network-engineer",
+      "cyber-security"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Penetration Testing / Red Team (authorised only)",
+     "concepts": "scoping; authorisation; reporting",
+     "tools": "Burp, ZAP",
+     "ai_automation": "AI-assisted analysis within scope",
+     "quality_standard": "written authorisation required",
+     "practical_task": "scoped test on own environment",
+     "evaluation": "validated findings",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "SOC, Incident Response & Forensics",
+     "concepts": "detection; containment; evidence; recovery",
+     "tools": "SIEM, EDR",
+     "ai_automation": "AI alert triage",
+     "quality_standard": "playbooks and evidence handling",
+     "practical_task": "incident runbook",
+     "evaluation": "MTTR",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Governance & Compliance (ISO 27001, GDPR)",
+     "concepts": "policies; controls; audits",
+     "tools": "GRC tools",
+     "ai_automation": "AI control mapping",
+     "quality_standard": "audit-ready evidence",
+     "practical_task": "control checklist",
+     "evaluation": "audit findings",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [
+      "data-governance"
+     ],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [
+      "data-governance"
+     ],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "name": "DevOps, Cloud & Infrastructure",
+   "owner_priority": "P1",
+   "weighted_coverage": 50,
+   "counts": {
+    "COVERED": 2,
+    "PARTIAL": 7,
+    "GAP": 2
+   },
+   "fill_plan": "Azure/Terraform/monitoring skills; Docker patterns (ECC) on demand",
+   "specializations": [
+    {
+     "name": "Linux, Networking, DNS & HTTP",
+     "concepts": "shell; processes; DNS; TLS; reverse proxies",
+     "tools": "Linux, nginx",
+     "ai_automation": "AI command explanation",
+     "quality_standard": "documented config",
+     "practical_task": "server triage",
+     "evaluation": "uptime",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "linux",
+      "network-engineer",
+      "shell-bash"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "linux",
+      "network-engineer",
+      "shell-bash"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Containers (Docker, Kubernetes)",
+     "concepts": "images; networking; orchestration; limits",
+     "tools": "Docker, kubectl",
+     "ai_automation": "AI Dockerfile review",
+     "quality_standard": "non-root; pinned images",
+     "practical_task": "containerised service",
+     "evaluation": "image size; startup",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "docker",
+      "kubernetes"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "docker",
+      "kubernetes"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "CI/CD Pipelines",
+     "concepts": "build; test; scan; artifact; approvals",
+     "tools": "GitHub Actions, Azure Pipelines",
+     "ai_automation": "AI pipeline authoring",
+     "quality_standard": "pinned actions; least privilege",
+     "practical_task": "pipeline with gates",
+     "evaluation": "lead time; failure rate",
+     "dedicated": [],
+     "related": [
+      "devsecops",
+      "release-readiness"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "devsecops",
+      "release-readiness"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Infrastructure as Code",
+     "concepts": "Terraform; Ansible; drift",
+     "tools": "Terraform",
+     "ai_automation": "AI plan review",
+     "quality_standard": "reviewed plans",
+     "practical_task": "IaC module",
+     "evaluation": "drift",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "terraform"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "terraform"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Cloud Platforms (Azure, AWS, GCP, Cloudflare)",
+     "concepts": "IAM; networking; PaaS; cost",
+     "tools": "Azure, AWS",
+     "ai_automation": "AI architecture review",
+     "quality_standard": "well-architected",
+     "practical_task": "cloud deployment design",
+     "evaluation": "cost; availability",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "aws",
+      "aws-best-practices",
+      "cloudflare"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "aws",
+      "aws-best-practices",
+      "cloudflare"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Environments, CDN & Reverse Proxy",
+     "concepts": "Front Door; forwarded headers; allowed hosts; per-env config",
+     "tools": "Azure Front Door, IIS",
+     "ai_automation": "automated environment diff (web-qa compare)",
+     "quality_standard": "consistent per environment",
+     "practical_task": "environment troubleshooting",
+     "evaluation": "env-only defects",
+     "dedicated": [
+      "deployment-environments-and-edge",
+      "web-qa"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "deployment-environments-and-edge",
+      "web-qa"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Release Management",
+     "concepts": "readiness gates; rollback; migrations",
+     "tools": "pipelines",
+     "ai_automation": "automated readiness report",
+     "quality_standard": "no deploy without owner",
+     "practical_task": "release readiness review",
+     "evaluation": "failed releases",
+     "dedicated": [
+      "release-readiness"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "release-readiness"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Monitoring, Observability & SRE",
+     "concepts": "logs; metrics; traces; SLOs; alerting",
+     "tools": "App Insights, Grafana",
+     "ai_automation": "AI incident analysis",
+     "quality_standard": "SLO-based alerts",
+     "practical_task": "dashboards and alerts",
+     "evaluation": "MTTD/MTTR",
+     "dedicated": [],
+     "related": [
+      "dotnet-enterprise-engineering"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "dotnet-enterprise-engineering"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Backup, DR & High Availability",
+     "concepts": "RPO/RTO; failover; restore tests",
+     "tools": "Azure Backup",
+     "ai_automation": "AI runbook drafting",
+     "quality_standard": "tested restores",
+     "practical_task": "restore drill",
+     "evaluation": "RTO met",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Git & Repository Workflow",
+     "concepts": "branching; reviews; protection; worktrees",
+     "tools": "git, GitHub",
+     "ai_automation": "AI PR summaries (owner commits)",
+     "quality_standard": "protected branches",
+     "practical_task": "repo workflow setup",
+     "evaluation": "review time",
+     "dedicated": [],
+     "related": [
+      "repository-onboarding"
+     ],
+     "rubrics": [
+      "git-github"
+     ],
+     "rules": [
+      "global-git-safety"
+     ],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "repository-onboarding"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "git-github"
+     ],
+     "found_rules": [
+      "global-git-safety"
+     ],
+     "pending_sync": []
+    },
+    {
+     "name": "FinOps",
+     "concepts": "cost allocation; rightsizing; budgets",
+     "tools": "Azure Cost Mgmt",
+     "ai_automation": "AI cost anomaly review",
+     "quality_standard": "tagged resources",
+     "practical_task": "cost review",
+     "evaluation": "cost per unit",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "name": "Data, Analytics & Machine Learning",
+   "owner_priority": "P1",
+   "weighted_coverage": 44,
+   "counts": {
+    "COVERED": 1,
+    "PARTIAL": 5,
+    "GAP": 2
+   },
+   "fill_plan": "analytics/data skills on demand (BI, ETL, ML) after the owner confirms priorities",
+   "specializations": [
+    {
+     "name": "Business Intelligence & Dashboards",
+     "concepts": "KPIs; semantic models; dashboards; storytelling with data",
+     "tools": "Power BI, Looker Studio",
+     "ai_automation": "natural-language BI; AI chart drafts",
+     "quality_standard": "single source of truth",
+     "practical_task": "KPI dashboard",
+     "evaluation": "decision usage",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Data Engineering (ETL/ELT, pipelines, warehousing)",
+     "concepts": "ingestion; transformation; orchestration; modeling",
+     "tools": "dbt, Airflow, ADF",
+     "ai_automation": "AI pipeline authoring with review",
+     "quality_standard": "tested, idempotent pipelines",
+     "practical_task": "ELT pipeline",
+     "evaluation": "freshness; failure rate",
+     "dedicated": [],
+     "related": [
+      "database-engineering"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "database-engineering"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "SQL Analytics & Data Modeling",
+     "concepts": "star schema; window functions; query tuning",
+     "tools": "SQL Server, PostgreSQL",
+     "ai_automation": "AI SQL drafting and tuning",
+     "quality_standard": "correct, performant queries",
+     "practical_task": "analytics model and queries",
+     "evaluation": "query time; correctness",
+     "dedicated": [],
+     "related": [
+      "database-engineering",
+      "postgres-patterns"
+     ],
+     "rubrics": [
+      "sql",
+      "postgresql-dba"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "database-engineering",
+      "postgres-patterns"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "sql",
+      "postgresql-dba"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Web & Marketing Analytics",
+     "concepts": "events; attribution; funnels; consent",
+     "tools": "GA4, GTM",
+     "ai_automation": "AI tracking-plan review",
+     "quality_standard": "consent-aware",
+     "practical_task": "tracking plan and dashboard",
+     "evaluation": "data accuracy",
+     "dedicated": [
+      "conversion-tracking"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "conversion-tracking"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Statistics & Predictive Analytics",
+     "concepts": "distributions; inference; experiments; forecasting",
+     "tools": "Python, R",
+     "ai_automation": "AI-assisted analysis with human validation",
+     "quality_standard": "valid methodology",
+     "practical_task": "forecast or A/B analysis",
+     "evaluation": "calibration; error",
+     "dedicated": [],
+     "related": [
+      "inventory-demand-planning"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "inventory-demand-planning"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Machine Learning, Deep Learning, NLP, Vision",
+     "concepts": "features; training; evaluation; overfitting",
+     "tools": "scikit-learn, PyTorch",
+     "ai_automation": "AutoML and AI assistants",
+     "quality_standard": "held-out evaluation",
+     "practical_task": "baseline model",
+     "evaluation": "metric vs baseline",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "MLOps & Model Serving",
+     "concepts": "versioning; monitoring; drift; inference",
+     "tools": "MLflow",
+     "ai_automation": "AI monitoring",
+     "quality_standard": "reproducible training",
+     "practical_task": "model deployment",
+     "evaluation": "drift; latency",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "inference-engineering"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "inference-engineering"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Data Governance & Privacy",
+     "concepts": "classification; retention; consent; masking",
+     "tools": "catalogs",
+     "ai_automation": "AI classification suggestions",
+     "quality_standard": "documented ownership",
+     "practical_task": "data classification",
+     "evaluation": "policy compliance",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [
+      "data-governance",
+      "privacy-and-secrets"
+     ],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [
+      "data-governance",
+      "privacy-and-secrets"
+     ],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "name": "AI Engineering & Automation",
+   "owner_priority": "P0",
+   "weighted_coverage": 67,
+   "counts": {
+    "COVERED": 3,
+    "PARTIAL": 6,
+    "GAP": 0
+   },
+   "fill_plan": "evals and RAG skills; n8n skills only if n8n is adopted",
+   "specializations": [
+    {
+     "name": "LLM Fundamentals, Prompt & Context Engineering",
+     "concepts": "tokens; context windows; prompting; progressive disclosure",
+     "tools": "Claude, Gemini",
+     "ai_automation": "context budgeting and compaction",
+     "quality_standard": "measured context cost",
+     "practical_task": "prompt/context design",
+     "evaluation": "output quality; tokens",
+     "dedicated": [],
+     "related": [
+      "context-budget",
+      "strategic-compact",
+      "token-budget-advisor"
+     ],
+     "rubrics": [
+      "ai-engineer"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "context-budget",
+      "strategic-compact",
+      "token-budget-advisor"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "ai-engineer"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "RAG, Embeddings & Vector Search",
+     "concepts": "chunking; embeddings; hybrid search; reranking",
+     "tools": "pgvector, Elasticsearch",
+     "ai_automation": "AI retrieval pipelines",
+     "quality_standard": "evaluated retrieval",
+     "practical_task": "RAG prototype",
+     "evaluation": "answer accuracy",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "ai-engineer",
+      "elasticsearch"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "ai-engineer",
+      "elasticsearch"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Agents & Agentic Workflows",
+     "concepts": "planning; tool use; multi-agent; independent review; loops",
+     "tools": "Claude Code, Antigravity",
+     "ai_automation": "router plus 16 agents and workflow skills",
+     "quality_standard": "independent verification; bounded loops",
+     "practical_task": "feature-delivery workflow",
+     "evaluation": "defects escaped; rework",
+     "dedicated": [
+      "work-router",
+      "feature-delivery",
+      "bugfix-and-debugging",
+      "planner",
+      "principal-architect",
+      "code-explorer"
+     ],
+     "related": [],
+     "rubrics": [
+      "ai-agents"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "work-router",
+      "feature-delivery",
+      "bugfix-and-debugging",
+      "planner",
+      "principal-architect",
+      "code-explorer"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "ai-agents"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Tool Calling & MCP",
+     "concepts": "tool schemas; MCP servers; least privilege; token cost",
+     "tools": "MCP",
+     "ai_automation": "MCP policy: few servers, CLI preferred",
+     "quality_standard": "reviewed servers only",
+     "practical_task": "MCP selection and review",
+     "evaluation": "context overhead; incidents",
+     "dedicated": [],
+     "related": [
+      "work-router"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "work-router"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Evals, Guardrails & AI Security",
+     "concepts": "evaluation sets; red-teaming prompts; prompt injection defence",
+     "tools": "eval harnesses",
+     "ai_automation": "AI evals (not installed)",
+     "quality_standard": "reviewed third-party skills",
+     "practical_task": "agent evaluation",
+     "evaluation": "regression rate",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [
+      "security-first"
+     ],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [
+      "security-first"
+     ],
+     "pending_sync": []
+    },
+    {
+     "name": "Workflow Automation (scheduling, n8n, scripts)",
+     "concepts": "triggers; approvals; failure handling; idempotency",
+     "tools": "Claude /schedule and /loop, Antigravity automation, n8n",
+     "ai_automation": "design-first automation; outward actions need approval",
+     "quality_standard": "approval for posting/sending/spending",
+     "practical_task": "scheduled report automation",
+     "evaluation": "success rate",
+     "dedicated": [],
+     "related": [
+      "work-router"
+     ],
+     "rubrics": [],
+     "rules": [
+      "external-actions"
+     ],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "work-router"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [
+      "external-actions"
+     ],
+     "pending_sync": []
+    },
+    {
+     "name": "AI-Assisted Software Development",
+     "concepts": "spec-first; TDD; review loops; verification",
+     "tools": "Claude Code",
+     "ai_automation": "workflows with independent review",
+     "quality_standard": "author never approves own change",
+     "practical_task": "AI-assisted feature with review",
+     "evaluation": "escaped defects",
+     "dedicated": [
+      "verification-loop",
+      "independent-code-review",
+      "tdd-workflow"
+     ],
+     "related": [],
+     "rubrics": [
+      "vibe-coding"
+     ],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "verification-loop",
+      "independent-code-review",
+      "tdd-workflow"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "vibe-coding"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Research Automation",
+     "concepts": "source gathering; verification; synthesis",
+     "tools": "web search, MCP",
+     "ai_automation": "agent research with citations",
+     "quality_standard": "sources cited",
+     "practical_task": "evidence-based report",
+     "evaluation": "citation accuracy",
+     "dedicated": [
+      "research-ops",
+      "deep-research"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [
+      "external-actions"
+     ],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "research-ops",
+      "deep-research"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [
+      "external-actions"
+     ],
+     "pending_sync": []
+    },
+    {
+     "name": "Inference Engineering & Fine-tuning",
+     "concepts": "serving; quantisation; batching; fine-tuning",
+     "tools": "vLLM",
+     "ai_automation": "AI profiling",
+     "quality_standard": "measured latency/cost",
+     "practical_task": "inference optimisation",
+     "evaluation": "throughput; cost",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "inference-engineering"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "inference-engineering"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "name": "Project & Delivery Management",
+   "owner_priority": "P2",
+   "weighted_coverage": 50,
+   "counts": {
+    "COVERED": 3,
+    "PARTIAL": 1,
+    "GAP": 3
+   },
+   "fill_plan": "agile/estimation knowledge skills (low priority)",
+   "specializations": [
+    {
+     "name": "Planning & Task Decomposition",
+     "concepts": "scope; dependencies; acceptance criteria; risks",
+     "tools": "Jira, Linear",
+     "ai_automation": "AI plan drafting",
+     "quality_standard": "testable steps",
+     "practical_task": "implementation plan",
+     "evaluation": "plan accuracy",
+     "dedicated": [
+      "planner",
+      "feature-delivery"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "planner",
+      "feature-delivery"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Agile, Scrum & Kanban",
+     "concepts": "ceremonies; backlog; velocity; WIP limits",
+     "tools": "Jira, Azure Boards",
+     "ai_automation": "AI backlog grooming",
+     "quality_standard": "team agreements",
+     "practical_task": "sprint plan",
+     "evaluation": "predictability",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Estimation & Budgeting",
+     "concepts": "sizing; ranges; capacity; cost",
+     "tools": "spreadsheets",
+     "ai_automation": "AI estimate sanity checks",
+     "quality_standard": "ranges not points",
+     "practical_task": "estimate with assumptions",
+     "evaluation": "estimate error",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Stakeholder & Change Management",
+     "concepts": "communication plans; expectations; change control",
+     "tools": "docs",
+     "ai_automation": "AI status summaries",
+     "quality_standard": "transparent reporting",
+     "practical_task": "status report",
+     "evaluation": "stakeholder satisfaction",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Release & Delivery Governance",
+     "concepts": "readiness; rollback; sign-off",
+     "tools": "pipelines",
+     "ai_automation": "automated readiness report",
+     "quality_standard": "owner approves deploys",
+     "practical_task": "release readiness",
+     "evaluation": "failed releases",
+     "dedicated": [
+      "release-readiness"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "release-readiness"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Documentation & Handover",
+     "concepts": "ADRs; repo maps; runbooks",
+     "tools": "Markdown",
+     "ai_automation": "AI documentation drafts",
+     "quality_standard": "accurate and current",
+     "practical_task": "handover pack",
+     "evaluation": "onboarding time",
+     "dedicated": [
+      "doc-coauthoring",
+      "architecture-decision-records",
+      "repository-onboarding"
+     ],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "COVERED",
+     "found_dedicated": [
+      "doc-coauthoring",
+      "architecture-decision-records",
+      "repository-onboarding"
+     ],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Technical Leadership & Enterprise Architecture",
+     "concepts": "standards; reviews; technology strategy",
+     "tools": "ADRs",
+     "ai_automation": "AI option analysis",
+     "quality_standard": "justified decisions",
+     "practical_task": "architecture review",
+     "evaluation": "rework",
+     "dedicated": [],
+     "related": [
+      "principal-architect",
+      "independent-code-review"
+     ],
+     "rubrics": [
+      "software-architect",
+      "forward-deployed-engineer"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "principal-architect",
+      "independent-code-review"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "software-architect",
+      "forward-deployed-engineer"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "name": "IT & Enterprise Operations",
+   "owner_priority": "P2",
+   "weighted_coverage": 40,
+   "counts": {
+    "COVERED": 0,
+    "PARTIAL": 4,
+    "GAP": 1
+   },
+   "fill_plan": "IT-ops knowledge skills (low priority)",
+   "specializations": [
+    {
+     "name": "IT Support & Helpdesk",
+     "concepts": "ticketing; triage; knowledge base",
+     "tools": "ServiceNow",
+     "ai_automation": "AI ticket triage",
+     "quality_standard": "SLA tracking",
+     "practical_task": "KB article set",
+     "evaluation": "time to resolution",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "GAP",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Systems Administration",
+     "concepts": "users; patching; backups; scripting",
+     "tools": "PowerShell, Linux",
+     "ai_automation": "AI script review",
+     "quality_standard": "least privilege",
+     "practical_task": "admin runbook",
+     "evaluation": "uptime",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "linux",
+      "shell-bash"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "linux",
+      "shell-bash"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "Networking & Connectivity",
+     "concepts": "TCP/IP; DNS; VPN; firewalls",
+     "tools": "Wireshark",
+     "ai_automation": "AI log triage",
+     "quality_standard": "documented topology",
+     "practical_task": "connectivity troubleshooting",
+     "evaluation": "incident time",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [
+      "network-engineer"
+     ],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [
+      "network-engineer"
+     ],
+     "found_rules": [],
+     "pending_sync": []
+    },
+    {
+     "name": "IT Governance & Policies",
+     "concepts": "policies; audits; asset management",
+     "tools": "GRC tools",
+     "ai_automation": "AI policy drafting",
+     "quality_standard": "audit-ready",
+     "practical_task": "policy set",
+     "evaluation": "audit findings",
+     "dedicated": [],
+     "related": [],
+     "rubrics": [],
+     "rules": [
+      "data-governance"
+     ],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [
+      "data-governance"
+     ],
+     "pending_sync": []
+    },
+    {
+     "name": "Enterprise CMS Platform Operations (IIS, Umbraco, Sitecore hosting)",
+     "concepts": "environments; deployments; config layering; backups",
+     "tools": "IIS, Azure",
+     "ai_automation": "AI runbook drafting",
+     "quality_standard": "per-environment config outside repo",
+     "practical_task": "environment runbook",
+     "evaluation": "environment-only incidents",
+     "dedicated": [],
+     "related": [
+      "deployment-environments-and-edge",
+      "sitecore-helix-unicorn",
+      "umbraco-delivery-conventions"
+     ],
+     "rubrics": [],
+     "rules": [],
+     "coverage": "PARTIAL",
+     "found_dedicated": [],
+     "found_related": [
+      "deployment-environments-and-edge",
+      "sitecore-helix-unicorn",
+      "umbraco-delivery-conventions"
+     ],
+     "user_installed_components": [],
+     "found_rubrics": [],
+     "found_rules": [],
+     "pending_sync": []
+    }
+   ]
+  }
+ ],
+ "integrity_warnings": []
+}

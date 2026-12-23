@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Registry, checks & tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check registry index & frontmatter
+        run: python tools/mak-registry.py check
+
+      - name: Check capability map integrity (report-only; host-installed skills absent on CI)
+        continue-on-error: true
+        run: python tools/build-capability-map.py --check
+
+      - name: Look for home folders and secrets
+        run: python tools/mak-share.py check
+
+      - name: Run routing & registry tests
+        run: python tools/tests/test_mak_registry.py
+
+      - name: Run unittest suite
+        run: |
+          python -c "
+          import pathlib, sys, unittest
+          loader = unittest.TestLoader()
+          suite = unittest.TestSuite()
+          for p in sorted(pathlib.Path('tools/tests').glob('test_*.py')):
+              if p.name == 'test_mak_registry.py':
+                  continue
+              suite.addTests(loader.discover('tools/tests', pattern=p.name))
+          result = unittest.TextTestRunner(verbosity=2).run(suite)
+          sys.exit(0 if result.wasSuccessful() else 1)
+          "
+
+      - name: Run skill-lint (report-only)
+        continue-on-error: true
+        run: python tools/skill-lint.py --summary

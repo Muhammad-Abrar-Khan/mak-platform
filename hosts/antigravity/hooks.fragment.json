@@ -1,0 +1,26 @@
+{
+  "ai-platform-git-safety": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{{MAK_PYTHON}} \"{{MAK_ROOT}}/tools/git-safety-gate.py\" --host antigravity",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": ".*(write|edit|replace|code_action|create_file|mcp|github).*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{{MAK_PYTHON}} \"{{MAK_ROOT}}/tools/git-safety-gate.py\" --host antigravity",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

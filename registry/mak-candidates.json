@@ -1,0 +1,156 @@
+{
+  "_note": "External skill candidates named by the owner. All UNREVIEWED: not trusted, not installed. Review license, contents, scripts, prompt-injection risk, maintenance before vendoring via tools/vendor-external.py.",
+  "status_values": [
+    "UNREVIEWED",
+    "REVIEWING",
+    "ADOPT",
+    "TRIAL",
+    "REFERENCE",
+    "REJECT"
+  ],
+  "candidates": [
+    {
+      "repo": "anthropics/skills",
+      "status": "ADOPT (partially vendored: webapp-testing, frontend-design, theme-factory)"
+    },
+    {
+      "repo": "google/skills",
+      "status": "UNREVIEWED"
+    },
+    {
+      "repo": "VoltAgent/awesome-agent-skills",
+      "status": "UNREVIEWED",
+      "type": "index list, not a skill source"
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "status": "UNREVIEWED",
+      "type": "index list"
+    },
+    {
+      "repo": "alirezarezvani/claude-skills",
+      "status": "UNREVIEWED"
+    },
+    {
+      "repo": "IHarisImran/claude-skills",
+      "status": "TRIAL (not installed)",
+      "reviewed": "2026-12-16 static read of SKILL.md, snapshot.ps1, LICENSE",
+      "license": "MIT",
+      "notes": "Only skill: windows-pc-cleanup. No hooks/MCP/network/telemetry/git. Ask-first per item, Recycle Bin default, read-only snapshot script. Risk: delete/registry/admin/diskpart commands are chosen by the model at run time; single maintainer, 18 stars. Use only with backups; prefer platform tools/storage-audit.py (read-only audit + allowlisted --clean)."
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "status": "UNREVIEWED",
+      "fills": "UI/UX gap"
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "status": "UNREVIEWED",
+      "fills": "design taste"
+    },
+    {
+      "repo": "heydamir/unslop",
+      "status": "UNREVIEWED",
+      "fills": "generic-AI-design removal"
+    },
+    {
+      "repo": "mikiarlo/awesome-growth-hacking-skills",
+      "status": "UNREVIEWED"
+    },
+    {
+      "repo": "kostja94/marketing-skills",
+      "status": "UNREVIEWED"
+    },
+    {
+      "repo": "remotion-dev/remotion",
+      "status": "UNREVIEWED",
+      "fills": "video; check license terms for commercial use"
+    },
+    {
+      "repo": "zhuyansen/awesome-claude-video-skills",
+      "status": "UNREVIEWED",
+      "type": "index list"
+    },
+    {
+      "repo": "VisualxIntelligence/motion-tools-and-skills",
+      "status": "UNREVIEWED",
+      "fills": "motion graphics gap"
+    },
+    {
+      "repo": "OWASP/wstg",
+      "status": "UNREVIEWED",
+      "type": "reference documentation, not a skill; CC license applies"
+    },
+    {
+      "repo": "anthropics/claude-cookbooks",
+      "status": "UNREVIEWED",
+      "type": "examples"
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "status": "UNREVIEWED"
+    },
+    {
+      "repo": "dotnet/skills",
+      "status": "ADOPT-CANDIDATE (aspnetcore, data, test plugins)",
+      "license": "MIT",
+      "notes": "Microsoft official; plugins may declare MCP/LSP; no Umbraco/Sitecore",
+      "reviewed": "2026-12-16 subagent web review (not re-verified locally)"
+    },
+    {
+      "repo": "trailofbits/skills",
+      "status": "ADOPT-CANDIDATE (sharp-edges, insecure-defaults, differential-review, supply-chain-risk-auditor)",
+      "license": "CC-BY-SA-4.0",
+      "notes": "pick plugins individually; some ship JS workflows; gh-cli plugin intercepts WebFetch",
+      "reviewed": "2026-12-16 subagent web review (not re-verified locally)"
+    },
+    {
+      "repo": "AgriciDaniel/claude-seo",
+      "status": "TRIAL (core skills only)",
+      "license": "MIT",
+      "notes": "hooks.json, optional MCP into ~/.claude.json, headless Chromium, paid API extensions, update script unverified",
+      "reviewed": "2026-12-16 subagent web review (not re-verified locally)"
+    },
+    {
+      "repo": "sanity-io/agent-toolkit",
+      "status": "ADOPT-CANDIDATE (seo-aeo-best-practices, content-modeling-best-practices; copy by hand)",
+      "license": "MIT",
+      "notes": "remote MCP optional; skip npx installer",
+      "reviewed": "2026-12-16 subagent web review (not re-verified locally)"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "status": "TRIAL offline / REFERENCE",
+      "license": "Apache-2.0",
+      "notes": "npx installer, binary download, update check, opt-in telemetry, optional hook",
+      "reviewed": "2026-12-16 subagent web review (not re-verified locally)"
+    },
+    {
+      "repo": "199-biotechnologies/claude-deep-research-skill",
+      "status": "REFERENCE (claim-ledger method)",
+      "license": "UNVERIFIED (README says MIT)",
+      "notes": "writes ~/Documents, optional MCP, stale since 2026-04",
+      "reviewed": "2026-12-16 subagent web review (not re-verified locally)"
+    },
+    {
+      "repo": "phuryn/pm-skills",
+      "status": "ADOPT-CANDIDATE (strategy-red-team only)",
+      "license": "MIT",
+      "notes": "do not run repo's Windows scheduled-task script",
+      "reviewed": "2026-12-16 subagent web review (not re-verified locally)"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "status": "SKIP",
+      "license": "Elastic-2.0",
+      "notes": "hooks block Read/WebFetch, MCP runs shell, conflicts with safety gate",
+      "reviewed": "2026-12-16 subagent web review (not re-verified locally)"
+    }
+  ],
+  "known_gap_without_candidate": [
+    "Blender modeling/rendering",
+    "Three.js/WebGL",
+    "photo/graphic design",
+    "video camera/lighting"
+  ]
+}

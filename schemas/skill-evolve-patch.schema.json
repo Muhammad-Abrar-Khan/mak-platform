@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.ai-engineering-platform/schemas/skill-evolve-patch.schema.json",
+  "title": "Skill Evolution Patch Proposal",
+  "description": "Validated patch proposal written by an agent after diagnosing verified failures. Prefers ## Gotchas or description tweaks over bloating instructions. Never auto-applied.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "skill_name",
+    "diagnosis_type",
+    "evidence_trace_ids",
+    "target_section",
+    "minimal_patch",
+    "rationale",
+    "risk_notes"
+  ],
+  "properties": {
+    "skill_name": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "diagnosis_type": {
+      "type": "string",
+      "enum": ["trigger_gap", "missing_gotcha", "tool_constraint"]
+    },
+    "evidence_trace_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "target_section": {
+      "type": "string",
+      "enum": ["description", "gotchas"]
+    },
+    "minimal_patch": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 1024
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 500
+    },
+    "risk_notes": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    }
+  }
+}

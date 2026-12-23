@@ -1,0 +1,44 @@
+# machine-local state and caches
+__pycache__/
+*.pyc
+*.tmp-sync
+reports/*.local.*
+registry/installed-components.json
+references/*/_clone/
+references/*/_download/
+.env*
+*.pem
+*.key
+references/_candidates/
+
+tools/webqa/node_modules/
+.work/
+
+# /mak v2 local state, logs, data, and private hold-out queries
+logs/
+state/
+data/
+tests/routing_holdout.json
+
+# Pre-v2 backups & local machine inventories / client audit dumps
+reports/backup/
+*.bak
+*.bak-*
+registry/inventories/
+registry/repository-register.json
+reports/repository-audit-*
+reports/repository-apply-*
+reports/storage/
+reports/pdf-conversion-report.json
+reports/phase*_diff*.patch
+reports/*-fixes-*
+.backups/
+
+# Everything about the owner, this machine and clients. Never commit it; tools/mak-share.py checks.
+/local/
+registry/installed-tools.json
+registry/measurements.json
+
+# Generated on first use; also lists the skills installed on this machine
+registry/skill-index.json
+registry/skill-index.json.*.tmp

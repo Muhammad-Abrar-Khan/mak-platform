@@ -1,0 +1,293 @@
+{
+ "source": "affaan-m/ECC",
+ "tag": "v2.2.3",
+ "commit": "c05b2d6614f62f6db0047669aa4eefb223d478f9",
+ "skills": {
+  "verification-loop": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 2792,
+   "scripts": [],
+   "hits": {
+    "secrets": 2
+   }
+  },
+  "strategic-compact": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 8608,
+   "scripts": [],
+   "hits": {
+    "install": 1,
+    "secrets": 19
+   }
+  },
+  "context-budget": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 8045,
+   "scripts": [],
+   "hits": {
+    "secrets": 24
+   }
+  },
+  "search-first": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 8210,
+   "scripts": [],
+   "hits": {
+    "install": 1
+   }
+  },
+  "documentation-lookup": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 4912,
+   "scripts": [],
+   "hits": {
+    "secrets": 3
+   }
+  },
+  "deep-research": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 6057,
+   "scripts": [],
+   "hits": {
+    "secrets": 1
+   }
+  },
+  "architecture-decision-records": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 7182,
+   "scripts": [],
+   "hits": {
+    "secrets": 1
+   }
+  },
+  "api-design": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 13224,
+   "scripts": [],
+   "hits": {
+    "secrets": 3
+   }
+  },
+  "postgres-patterns": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 3914,
+   "scripts": [],
+   "hits": {}
+  },
+  "database-migrations": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 12034,
+   "scripts": [],
+   "hits": {
+    "install": 8
+   }
+  },
+  "dotnet-patterns": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 9316,
+   "scripts": [],
+   "hits": {
+    "secrets": 39
+   }
+  },
+  "csharp-testing": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 8726,
+   "scripts": [],
+   "hits": {
+    "secrets": 10
+   }
+  },
+  "docker-patterns": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 14937,
+   "scripts": [],
+   "hits": {
+    "network": 2,
+    "destructive": 1,
+    "secrets": 19,
+    "injection": 1
+   }
+  },
+  "e2e-testing": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 8170,
+   "scripts": [],
+   "hits": {
+    "install": 4,
+    "secrets": 7
+   }
+  },
+  "accessibility": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 6546,
+   "scripts": [],
+   "hits": {}
+  },
+  "frontend-a11y": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 12861,
+   "scripts": [],
+   "hits": {
+    "secrets": 1
+   }
+  },
+  "backend-patterns": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 13349,
+   "scripts": [],
+   "hits": {
+    "secrets": 18
+   }
+  },
+  "mcp-dependency-review": "MISSING",
+  "agent-security-hardening": "MISSING",
+  "codebase-onboarding": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 8235,
+   "scripts": [],
+   "hits": {
+    "install": 1,
+    "secrets": 1
+   }
+  },
+  "token-budget-advisor": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 5740,
+   "scripts": [],
+   "hits": {
+    "secrets": 27,
+    "injection": 1
+   }
+  },
+  "security-scan": {
+   "files": [
+    "SKILL.md"
+   ],
+   "bytes": 4592,
+   "scripts": [],
+   "hits": {
+    "install": 14,
+    "secrets": 6,
+    "injection": 1
+   }
+  }
+ },
+ "agents": {
+  "silent-failure-hunter": {
+   "bytes": 1989,
+   "hits": {
+    "secrets": 3
+   },
+   "head": "name: silent-failure-hunter | description: Review code for silent failures, swallowed errors, bad fallbacks, and missing error propagation. | model: sonnet | tools: Read, Grep, Glob, Bash"
+  },
+  "a11y-architect": {
+   "bytes": 7339,
+   "hits": {
+    "secrets": 3
+   },
+   "head": "name: a11y-architect | description: Accessibility Architect specializing in WCAG 2.2 compliance for Web and Native platforms. Use PROACTIVELY when designing UI components, establishing design systems, or auditing code for inclusive user experiences. | model: sonnet | tools: Read, Write, Edit, Grep, Glob"
+  },
+  "build-error-resolver": {
+   "bytes": 4721,
+   "hits": {
+    "install": 7,
+    "destructive": 2,
+    "secrets": 3
+   },
+   "head": "name: build-error-resolver | description: Build and TypeScript error resolution specialist. Use PROACTIVELY when build fails or type errors occur. Fixes build/type errors only with minimal diffs, no architectural edits. Focuses on getting the build green quickly. | tools: Read, Write, Edit, Bash, Grep,"
+  },
+  "e2e-runner": {
+   "bytes": 5065,
+   "hits": {
+    "install": 8,
+    "secrets": 3
+   },
+   "head": "name: e2e-runner | description: End-to-end testing specialist using Vercel Agent Browser (preferred) with Playwright fallback. Use PROACTIVELY for generating, maintaining, and running E2E tests. Manages test journeys, quarantines flaky tests, uploads artifacts (screenshots, videos, traces), and ensur"
+  },
+  "doc-updater": {
+   "bytes": 4314,
+   "hits": {
+    "install": 3,
+    "secrets": 4
+   },
+   "head": "name: doc-updater | description: Documentation and codemap specialist. Use PROACTIVELY for updating codemaps and documentation. Generates docs/CODEMAPS/*, updates READMEs and guides. Backs the /update-codemaps and /update-docs commands. | tools: Read, Write, Edit, Bash, Grep, Glob | model: haiku"
+  },
+  "harness-optimizer": {
+   "bytes": 4909,
+   "hits": {
+    "destructive": 1,
+    "secrets": 6,
+    "injection": 2
+   },
+   "head": "name: harness-optimizer | description: Improve local agent-harness configuration reliability and cost using eval-driven grading (pass@k/pass^k) derived from the eval-harness skill. | tools: Read, Grep, Glob, Bash, Edit | model: sonnet | color: teal"
+  },
+  "refactor-cleaner": {
+   "bytes": 3686,
+   "hits": {
+    "install": 4,
+    "secrets": 3
+   },
+   "head": "name: refactor-cleaner | description: Dead code cleanup and consolidation specialist. Use PROACTIVELY for removing unused code, duplicates, and refactoring. Runs analysis tools (knip, depcheck, ts-prune) to identify dead code and safely removes it. | tools: Read, Write, Edit, Bash, Grep, Glob | model: so"
+  },
+  "docs-lookup": {
+   "bytes": 4564,
+   "hits": {
+    "secrets": 3
+   },
+   "head": "name: docs-lookup | description: When the user asks how to use a library, framework, or API or needs up-to-date code examples, use Context7 MCP to fetch current documentation and return answers with examples. Invoke for docs/API/setup questions. | tools: Read, Grep, mcp__context7__resolve-library-id, m"
+  },
+  "code-architect": {
+   "bytes": 2525,
+   "hits": {
+    "secrets": 3
+   },
+   "head": "name: code-architect | description: Designs feature architectures by analyzing existing codebase patterns and conventions, then providing implementation blueprints with concrete files, interfaces, data flow, and build order. | model: sonnet | tools: Read, Grep, Glob, Bash"
+  },
+  "pr-test-analyzer": {
+   "bytes": 1937,
+   "hits": {
+    "secrets": 3
+   },
+   "head": "name: pr-test-analyzer | description: Review pull request test coverage quality and completeness, with emphasis on behavioral coverage and real bug prevention. | model: sonnet | tools: Read, Grep, Glob, Bash"
+  }
+ }
+}

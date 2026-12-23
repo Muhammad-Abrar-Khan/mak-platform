@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.ai-engineering-platform/schemas/subagent-handoff.schema.json",
+  "title": "Subagent Handoff Contract",
+  "description": "Concise structured handoff returned by subagents to the mak orchestrator.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "original_task_spec",
+    "status",
+    "verified_facts",
+    "files_touched",
+    "open_risks",
+    "next_action"
+  ],
+  "properties": {
+    "original_task_spec": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Exact restated goal assigned to the subagent."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["done", "blocked", "partial", "cant_verify", "error"]
+    },
+    "verified_facts": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Evidence-backed facts verified directly (with file:line or command exit codes)."
+    },
+    "files_touched": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Paths created or modified (empty for read-only agents)."
+    },
+    "open_risks": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Unverified items, caveats, security risks, or remaining failures."
+    },
+    "next_action": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Single concrete recommended next step."
+    }
+  }
+}

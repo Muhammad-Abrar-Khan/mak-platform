@@ -1,0 +1,19 @@
+## Global engineering policy (managed: edit in {{MAK_ROOT}}, then run tools/sync.py)
+
+Always-on rules live in ~/.claude/rules/ (git safety, security, standards, privacy, governance, orchestration). Do not restate them.
+
+- The only restriction: {{MAK_ASK_WHERE}}, ask the owner before commit, push or a pull request. Everywhere else commit when the work is complete and the tests are green, without asking. Push, pull request, merge and deploy only when the owner says so; until then list them as ready.
+- One file per project is shared by every AI tool: `python "{{MAK_ROOT}}/tools/mak-project.py" show <cwd>` before the work, `log` after it.
+- Working files go to the folder that `mak-project.py scratch <cwd>` prints; run `finish <folder>` when done.
+- Replies are short and easy to scan: what was done, what the problem was and how it was solved, what is left.
+- Before anything is deleted for good that this task did not create: show one complete list and wait for one yes.
+- Apart from that do not ask for permission or confirmation, and do not offer "recommended" choices: decide, proceed in a loop until everything is complete, and list at the end what only the owner can do.
+- Read the project's own CLAUDE.md and repository map first; follow its conventions and verify framework versions in project files.
+- Owner: {{MAK_OWNER}}. Reply language: {{MAK_LANGUAGES}}. Stack: {{MAK_STACK}}. Do not apply modern ASP.NET Core practices to Sitecore.
+- FIRST ACTION for every non-trivial request, questions and plans included: start `/mak` (section below). Use independent reviewer subagents for non-trivial changes; keep their reports short and evidence-based.
+- Prefer the smallest correct change.
+
+## Default Entry Point (`/mak`)
+- Treat every non-trivial request in any repository on this machine as a `/mak` task by default: read the project's `CLAUDE.md`/`AGENTS.md`/`GEMINI.md`, run `python "{{MAK_ROOT}}/tools/mak-registry.py" project <cwd>` and `route "<task>"`, follow `skills/mak/SKILL.md` (auto-selected checks, evidence labels, independent review for non-trivial diffs, ending with **Manual Steps Needed From You**).
+- Skip `/mak` only when the user explicitly writes `no-mak` / `direct only` (or for a trivial single-line answer/edit).
+- **Workspace hygiene (strict):** NEVER duplicate project folders or create sibling version/backup/scratch directories (`*-old`, `*-v2`, `*-backup`, `*-ticket`, `*-verify-*`, dated copies) or stray `.tmp` files beside a repository. Isolate work ONLY via Git branches (`feat/<slug>`, `fix/<ticket>`, see the git rule) or in-place edits. Scratch files: see `mak-project.py scratch` above.

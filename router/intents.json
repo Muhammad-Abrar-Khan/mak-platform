@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "description": "Deterministic intent precedence for /mak hybrid router. Lower priority number wins.",
+  "precedence": [
+    {
+      "id": "secret_security_incident",
+      "priority": 1,
+      "tier": "read_only",
+      "triggers": [
+        "leaked", "leak", "exposed", "compromised", "breach", "incident",
+        "rotate key", "rotated", "secret exposed", "key exposed", "token leaked",
+        "credential leak", "api key leaked", ".env leaked", "hacked", "intrusion",
+        "prompt injection", "exfiltration", "malware", "rce", "vulnerability exploited",
+        "secret leak", "key leak", "password leaked",
+        "pasted an api key", "pasted api key"
+      ],
+      "preferred_skills": ["security-assessment", "security-gate", "api-security-audit", "security-reviewer"],
+      "question": "Is this an active secret exposure or security incident requiring immediate key rotation and containment?"
+    },
+    {
+      "id": "external_write",
+      "priority": 2,
+      "tier": "external_write",
+      "triggers": [
+        "send email", "send cold email", "send campaign", "send message", "send dm",
+        "publish", "deploy", "go live", "git push", "push to", "push branch",
+        "release", "create pr", "merge pr", "open pr", "post to", "tweet",
+        "publish post", "schedule post", "upload to", "live site", "production deploy",
+        "email bhejo", "post karo", "publish karo", "deploy karo", "push karo"
+      ],
+      "preferred_skills": ["release-readiness", "deployment-environments-and-edge", "emails", "content-engine"],
+      "question": "External writes require explicit approval and a clean pre-send/release check. Should this be prepared as a draft only?"
+    },
+    {
+      "id": "fix_verify",
+      "priority": 3,
+      "tier": "draft_internal",
+      "triggers": [
+        "fix", "bug", "broken", "crash", "crashes", "error", "exception",
+        "failing", "failed", "failure", "regression", "debug", "slow",
+        "timeout", "latency", "verify", "diagnose", "troubleshoot", "not working",
+        "500", "404", "401", "403", "theek", "masla", "kharab", "sust", "dhimi"
+      ],
+      "preferred_skills": ["bugfix-and-debugging", "debugging-and-root-cause", "tdd-workflow", "verification-loop"],
+      "question": "Can you share the failing command, error message, or target stack so I can narrow the fix?"
+    },
+    {
+      "id": "build",
+      "priority": 4,
+      "tier": "draft_internal",
+      "triggers": [
+        "build", "create", "design", "implement", "scaffold", "develop",
+        "add feature", "make", "write", "generate", "setup", "set up",
+        "draft", "launch", "banao", "banani", "banado", "likho", "tayyar"
+      ],
+      "preferred_skills": ["feature-delivery", "planner"],
+      "question": "Which stack, platform, or target deliverable should this be built for?"
+    },
+    {
+      "id": "audit_research",
+      "priority": 5,
+      "tier": "read_only",
+      "triggers": [
+        "audit", "review", "inspect", "check", "research", "compare",
+        "investigate", "evaluate", "assess", "benchmark", "survey",
+        "literature", "smoke test", "explain", "jaanch", "tehqiq", "dekho"
+      ],
+      "preferred_skills": ["independent-code-review", "research-ops", "deep-research", "seo-audit", "web-qa"],
+      "question": "Do you want a read-only audit/report or also proposed fixes?"
+    }
+  ]
+}
